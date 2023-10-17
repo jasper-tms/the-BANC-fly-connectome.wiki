@@ -1,0 +1,1 @@
+For now see https://github.com/htem/FANC_auto_recon/wiki/Neuron-annotations. Soon I'll add a dedicated set of annotations for the BANC.
