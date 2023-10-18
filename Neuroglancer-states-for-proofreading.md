@@ -1,4 +1,4 @@
-For proofreading the BANC, we highly recommend ONLY using neuroglancer states with the image data left-right flipped relative to the standard orientation. Doing this left-right flip makes it such that the fly's left is on the left and the fly's right is on the right. This is important to help avoid any confusion when adding annotations to the dataset about what is on the left versus the right.
+For proofreading the BANC, we highly recommend ONLY using neuroglancer states with the image data left-right flipped relative to the standard orientation. This flip puts fly's left side on the left of your screen and the fly's right side on the right of your screen. This is important to help avoid any confusion when adding annotations to the dataset about what is on the left versus the right.
 
 Zetta and the CAVE team have recommended we use spelunker.cave-explorer.org, which is a recent neuroglancer version with lots of nice updates relative to the classic neuromancer or ngl.flywire.ai.
 
