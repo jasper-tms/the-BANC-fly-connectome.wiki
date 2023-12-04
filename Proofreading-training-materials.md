@@ -8,7 +8,7 @@
 
 ## Try proofreading yourself
 ### [Link to the FANC sandbox](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/5413919147425792)
-This link uses spelunker, the version of neuroglancer we will use for the BANC, but takes you to work on a different connectome dataset (FANC, the Female Adult Nerve Cord). This specific FANC dataset is open access so anyone may edit it, and it won't be used for any science – it's **only** used for people like you to practice proofreading using neuroglancer. You may try out any buttons you wish, including doing merge and split proofreading operations on random neurons, without worrying that you're affecting important data. Use this to make sure you're comfortable with all the buttons in spelunker (some of which are explained below).
+This link uses spelunker, the version of neuroglancer we will use for the BANC, but takes you to work on a different connectome dataset (FANC, the Female Adult Nerve Cord). This specific FANC dataset is open access so anyone may edit it, and it won't be used for any science – it's **only** used for people like you to practice proofreading using spelunker. You may try out any buttons you wish, including doing merge and split proofreading operations on random neurons, without worrying that you're affecting important data. Use this to make sure you're comfortable with all the buttons in spelunker (some of which are explained below).
 
 ### How to use proofreading tools in spelunker
 - Merging
