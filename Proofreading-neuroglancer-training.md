@@ -1,4 +1,0 @@
-- [The BANC proofreading and annotation demo](https://www.youtube.com/watch?v=9IXrXjh5jdw) (Video)
-  - 18 mins for the basics / 44 mins for the basics plus additional proofreading and annotation demonstrations
-- [FlyWire/FAFB training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM)
-  - These materials are not specific to the BANC (they were made for the fly brain dataset FAFB), but they nevertheless contain useful information about connectomics, fly neurons, and neuroglancer that will help for doing work in the BANC.
