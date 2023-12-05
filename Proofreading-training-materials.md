@@ -13,8 +13,8 @@ This link uses spelunker, the version of neuroglancer we will use for the BANC, 
 ### How to use proofreading tools in spelunker
 - Merging
   - Press `m` to enter merge mode
-  - You might want to check the "auto-submit" box
-  - `Ctrl+click` on the source and the sink to select segments to merge. If you don't have "auto-submit" on, press `enter` to submit the merge.
+  - `Ctrl+click` on the source and the sink to select segments you want to merge. If the "auto-submit" box is checked, the merge will immediately be submitted.
+  - If you don't have "auto-submit" on, you can draw as many links as you'd like to indicate many different merges you plan to do, then press `enter` to submit the merge(s) whenever you want.
 - Splitting
   - Press `c` to enter multicut (split) mode
   - `Ctrl+click` to put some red points down
