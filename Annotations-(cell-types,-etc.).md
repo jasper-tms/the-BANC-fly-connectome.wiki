@@ -11,6 +11,7 @@ Proofreaders can query and upload to this table easily via the Slack app @banc-b
 This table contains information about how well proofread a neuron is. The terms that this table currently accepts are:
 - `spans neck` (the neuron's branch in the neck connective is correctly continued all the way between the brain and the VNC)
 - `no major merge errors`
+- `backbone proofread` (the neuron has all of its major branches, and it doesn't have any large branches that belong to other neurons or glia)
 - `publication quality`
 
 Proofreaders can query and upload to this table easily via the Slack app @banc-bot.
