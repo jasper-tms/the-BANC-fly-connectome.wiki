@@ -7,7 +7,7 @@
 - The brain can be seen in z indices 0 through 6206.
 - The ventral nerve cord can be seen in z indices 1438 through 7009. (Peripheral nerves exiting the ventral nerve cord can be seen down to z index 640.)
 - The neck connective can be seen in z indices ~2350 through ~3280.
-- As you scroll from lower z indices to higher indices, you scroll from the fly's ventral side to its dorsal side, i.e. z index 0 shows the most ventral part of the nervous system and z index 7009 shows the most dorsal part.
+- As you go from lower z indices to higher indices, you go from the fly's ventral side to its dorsal side, i.e. z index 0 shows the most ventral part of the nervous system and z index 7009 shows the most dorsal part.
 
 
 ## Dataset size
@@ -20,7 +20,8 @@ Each raw image from the microscope is 2048x2048 pixels * 16-bits per pixel -> 8.
   - 18.6 million images (37.5% of the captured images) were used for rendering the final dataset.
     - The other 20.5% of the captured images were used in stitching but excluded from rendering for not containing tissue – see blue regions in the example image below.
 
-<img width=540 style="transform: rotate(90deg);" src=https://user-images.githubusercontent.com/23616964/188310519-73dfe5b3-6c92-4bac-91ac-c6380d82cdaf.png>
+<img src=https://github.com/jasper-tms/the-BANC-fly-connectome/assets/23616964/f775c04b-fad9-4900-9b97-25e33e867789>
+
 
 ### Size of final aligned dataset
 - TODO number of voxels in final aligned dataset
