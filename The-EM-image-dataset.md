@@ -14,11 +14,11 @@
 ### Raw count of images / terabytes
 Each raw image from the microscope is 2048x2048 pixels * 16-bits per pixel -> 8.4 megabytes per image.
 - 49.7 million images (416 terabytes) were captured (average of ~7000 images from each of the ~7000 sections) using the electron microscope.
-    - This total excludes a few million additional images that were captured during imaging runs that were not included in the final dataset.
-  - 28.8 million images (58% of the captured images) were used in the stitching process (the process of determining how the few thousand images for each section should be stitched/montaged).
-    - The other 42% of captured images were excluded for being outside the convex hull of the tissue – see red regions in example image below.
-  - 18.6 million images (37.5% of the captured images) were used for rendering the final dataset.
-    - The other 20.5% of the captured images were used in stitching but excluded from rendering for not containing tissue – see blue regions in the example image below.
+  - This total excludes a few million additional images that were captured during imaging runs that were not included in the final dataset.
+- 28.8 million images (58% of the captured images) were used in the stitching process (the process of determining how the few thousand images for each section should be stitched/montaged).
+  - The other 42% of captured images were excluded for being outside the convex hull of the tissue – see red regions in example image below.
+- 18.6 million images (37.5% of the captured images) were used for rendering the final dataset.
+  - The other 20.5% of the captured images were used in stitching but excluded from rendering for not containing tissue – see blue regions in the example image below.
 
 <img src=https://github.com/jasper-tms/the-BANC-fly-connectome/assets/23616964/f775c04b-fad9-4900-9b97-25e33e867789>
 
