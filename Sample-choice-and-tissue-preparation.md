@@ -5,7 +5,7 @@
 - Age: 5-6 days post eclosion (117-146 hrs) 
   - Eclosion date: Between October 20th 5pm and October 21st 5pm, 2020
   - Dissection date: October 26th, 2020, between 2pm and 7pm
-- Rearing: Raised at room temperature [TODO confirm it was group-housed, not isolated]
+- Rearing: Raised at room temperature. Raised in a vial with other flies until Oct 25th ~3pm, 2020 (4-5 days post eclosion) when it was run through a behavioral assay and then subsequently housed individually for ~1 day until dissection.
 
 ## Behavior information
 - Fly ID number: T2F73
