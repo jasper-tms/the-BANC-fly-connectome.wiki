@@ -24,6 +24,32 @@ These 4 messages are all different ways of requesting information about a neuron
 - The third and fourth examples use the coordinate of a point inside that neuron, copied from the top left corner of neuroglancer.
 - You can use one `?` to request a basic list of annotations on the neuron, or you can use two `??` to request the neuron's annotations with additional details (e.g. when each annotation was posted, who posted it, which CAVE table it comes from).
 
+## `!`: Add a new annotation to a cell
+Annotations should be added to cells only after that have been proofread enough to be recognizable (for example, a neuron should probably have a cell body, a dendritic region, and an axon). If a cell doesn't look anywhere near proofread yet, consider making some edits to help it look more accurately reconstructed before adding an annotation.
+
+Example messages that show how to use the `add annotations` feature. (You could try running these exact commands, but they won't do anything because these cells already have these annotations):
+- 720575941622740682! motor neuron
+- 110568, 107775, 3100! motor neuron
+
+These examples mark a cell as a motor neuron. For many cells, you can use the first type of message where you provide the cell's segment ID. However, if that cell doesn't yet have an "anchor point" (e.g. a point in the nucleus table), the bot won't know where to put your annotation if you just provide a segment ID. Instead, @banc-bot will request that you provide a specific point at which to put the annotation. The point you use should be a point inside the large-diameter backbone of the neuron, which you're sure won't be cut off as proofreading continues.
+
+You'll need to add broad annotations first (like `sensory neuron`), after which you can add more specific annotations (like `chordotonal neuron`). For a complete description of the BANC's annotation hierarchy, check out our dedicated page on [[Annotations (cell types, etc.)]]. As an example, if you found [this claw chordotonal sensory neuron](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4807860200407040) and wanted to annotate it, you'd send @banc-bot the following messages (one at a time, waiting for a reply from the bot after each one):
+- 158012, 149966, 2921! sensory neuron
+- 158012, 149966, 2921! chordotonal neuron
+- 158012, 149966, 2921! claw chordotonal neuron
+
+You'd then want to ask the bot `158012, 149966, 2921?` or `158012, 149966, 2921??` to see your three annotations.
+
+We are constantly expanding our list of annotations for the BANC. If you have a suggestion of something to add to what's currently listed on [[Annotations (cell types, etc.)]], which @banc-bot would then recognize, definitely post about it in the FlyWire Slack to see what everyone thinks and get your annotation added!
+
+### Giving neurons names
+If you want to annotate a neuron's identity (it's "name"), you can do that by sending a message like:
+- 720575941460783117! neuron identity: DNx01
+
+By including `neuron identity: ` in front of your annotation, @banc-bot will accept any text you put afterward. (Normally, @banc-bot only accepts text that's listed over on [[Annotations (cell types, etc.)]].) These `neuron identity: ` annotations are stored in the database slightly differently to keep them separate from the standard annotations, but you can still see these identity annotations like normal if you ask for `720575941460783117?` or `720575941460783117??` (but notice that in the response to the `??` message, you'll see that the `annotation_class` is `neuron identity` for this annotation).
+
+Neurons may have many names/identities. In fact, it's encouraged! Feel free to add the name that you or your lab uses for a neuron, even if that neuron has already been given one or more names by other members of the community.
+
 ## Miscellaneous
 - @banc-bot's source code is available in the current GitHub repository, [here](https://github.com/jasper-tms/the-BANC-fly-connectome/blob/main/slackbots/annotation_bot.py). If you're interested in setting up your own slackbot to do something similar, instructions are written at the top of the source code that describe how to do it.
 - If you have suggestions for improvements or new feature requests, feel free to [open a new issue](https://github.com/jasper-tms/the-BANC-fly-connectome/issues) or post about it on the FlyWire Slack workspace to discuss it with other members of the community.
