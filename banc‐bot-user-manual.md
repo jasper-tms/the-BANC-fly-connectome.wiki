@@ -14,3 +14,7 @@ As shown in the examples, send the bot a message starting with the word "find" f
 
 Currently, you can't use `or` – for example if you want to search for all ascending OR descending neurons that have their soma on the left side, currently the best option is to do two searches one after the other: "find ascending and soma on left" and then "find descending and soma on left". If an `or` feature would help you, feel free to send Jasper a message on Slack about it and maybe he'll do it :)
 
+
+## Miscellaneous
+- @banc-bot's source code is available in the current GitHub repository, [here](https://github.com/jasper-tms/the-BANC-fly-connectome/blob/main/slackbots/annotation_bot.py). If you're interested in setting up your own slackbot to do something similar, instructions are written at the top of the source code that describe how to do it.
+- If you have suggestions for improvements or new feature requests, feel free to [open a new issue](https://github.com/jasper-tms/the-BANC-fly-connectome/issues) or post about it on the FlyWire Slack workspace to discuss it with other members of the community.
