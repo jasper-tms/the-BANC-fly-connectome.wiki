@@ -15,4 +15,5 @@ A manuscript describing the BANC is currently in preparation.
 - [[Proofreading training materials]]
 - [[Neuroglancer states for proofreading]]
 - [[Annotations (cell types, etc.)]]
+- [[banc‐bot user manual]]
 - [Join the FlyWire community to contribute yourself](https://flywire.ai/banc)
