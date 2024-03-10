@@ -51,5 +51,6 @@ By including `neuron identity: ` in front of your annotation, @banc-bot will acc
 Neurons may have many names/identities. In fact, it's encouraged! Feel free to add the name that you or your lab uses for a neuron, even if that neuron has already been given one or more names by other members of the community.
 
 ## Miscellaneous
+- Jasper recorded a [demo of proofreading and annotating using @banc-bot](https://www.youtube.com/watch?v=9IXrXjh5jdw) (18 mins for the basics / 44 mins for the basics plus additional proofreading and annotation demonstrations)
 - @banc-bot's source code is available in the current GitHub repository, [here](https://github.com/jasper-tms/the-BANC-fly-connectome/blob/main/slackbots/annotation_bot.py). If you're interested in setting up your own slackbot to do something similar, instructions are written at the top of the source code that describe how to do it.
 - If you have suggestions for improvements or new feature requests, feel free to [open a new issue](https://github.com/jasper-tms/the-BANC-fly-connectome/issues) or post about it on the FlyWire Slack workspace to discuss it with other members of the community.
