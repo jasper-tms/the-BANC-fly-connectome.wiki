@@ -3,7 +3,7 @@
 
 This table contains information about cell types (e.g. `sensory neuron` vs `motor neuron`) and cell anatomy (e.g. `descending` vs `ascending`, `soma on left` vs `soma on right`). This is a hierarchically organized table – after a general annotation like `sensory neuron` is added, further annotations can be added to specify finer cell types, for instance `chordotonal neuron`, and then even finer with `claw chordotonal neuron`.
 
-Proofreaders can query and upload to this table easily via the Slack app @banc-bot.
+Proofreaders can query and upload to this table easily via the Slack app [@banc-bot](banc‐bot-user-manual).
 
 Here is the full list of annotations that can be posted to / found in this table:
 
@@ -71,4 +71,4 @@ This table contains information about how well proofread a neuron is. The terms 
 - `backbone proofread` (the neuron has all of its major branches, and it doesn't have any large branches that belong to other neurons or glia)
 - `publication quality`
 
-Proofreaders can query and upload to this table easily via the Slack app @banc-bot.
+Proofreaders can query and upload to this table easily via the Slack app [@banc-bot](banc‐bot-user-manual).
