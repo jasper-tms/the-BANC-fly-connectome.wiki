@@ -52,6 +52,15 @@ By including `neuron identity: ` in front of your annotation, @banc-bot will acc
 
 Neurons may have many names/identities. In fact, it's encouraged! Feel free to add the name that you or your lab uses for a neuron, even if that neuron has already been given one or more names by other members of the community.
 
+## `-`: Delete an annotation that you made
+These sorts of messages will delete an annotation on a neuron, if you're the one who made that annotation:
+- 720575941622740682- motor neuron
+- 110568, 107775, 3100- motor neuron
+
+These look just like the `!` commands used to add annotations, but with a `-` (minus sign) instead.
+
+If you try to delete an annotation that someone else made, the bot won't delete it but instead will tell you who made the annotation so you can contact them and ask them to delete the annotation if you want to.
+
 ## Miscellaneous
 - Jasper recorded a [demo of proofreading and annotating using @banc-bot](https://www.youtube.com/watch?v=9IXrXjh5jdw) (18 mins for the basics / 44 mins for the basics plus additional proofreading and annotation demonstrations)
 - @banc-bot's source code is available in the current GitHub repository, [here](https://github.com/jasper-tms/the-BANC-fly-connectome/blob/main/slackbots/annotation_bot.py). If you're interested in setting up your own slackbot to do something similar, instructions are written at the top of the source code that describe how to do it.
