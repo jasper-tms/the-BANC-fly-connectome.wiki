@@ -2,6 +2,8 @@
 
 To interact with the BANC's annotations effectively, it will help to first familiarize yourself with the current list of annotations we use, listed [here](Annotations-(cell-types,-etc.))
 
+@banc-bot is currently running in the #banc channel on the FlyWire Forum Slack workspace. You will be added to that channel when you're given access to the BANC dataset so that you also have access to @banc-bot.
+
 ## `Find` certain types of cells
 Example messages you can send to @banc-bot to test out the `find` feature:
 - find neck motor neuron
