@@ -22,6 +22,6 @@ This link uses spelunker, the version of neuroglancer we will use for the BANC, 
   - `Ctrl+click" to put some blue points down
   - Press `enter` to submit the split
 - Find path
-  - Press `shift+f` to enter find path mode
+  - Press `f` to enter find path mode
   - `Ctrl+click` on two points you want to find the path between
   - Press `enter` to find a path
