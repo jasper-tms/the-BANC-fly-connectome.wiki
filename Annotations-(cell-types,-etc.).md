@@ -35,6 +35,8 @@ Here is the full list of annotations that can be posted to / found in this table
     - wing UM neuron
     - haltere UM neuron
     - abdominal UM neuron
+- glia
+  - trachea
 
 ### soma side
 - soma on left
