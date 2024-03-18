@@ -14,5 +14,5 @@ The two key features in this image, corresponding to the two bullet points above
 
 Zetta and the CAVE team have recommended we use [spelunker.cave-explorer.org](https://spelunker.cave-explorer.org) (a recent neuroglancer version with lots of nice updates compared to to the older [neuromancer-seung-import.appspot.com](https://neuromancer-seung-import.appspot.com) and [ngl.flywire.ai](https://ngl.flywire.ai)). Here is a base proofreading state through spelunker. Please bookmark it and make sure to always start from this state, or an equivalent one with the image data left-right flipped and the voxel size set to [4, 4, 45] nm.
 
-### [State with faster EM image loading (recommended)](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/5713937658019840)
-### [State with slightly higher EM image quality](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6276887611441152)
+### [State with faster EM image loading (recommended)](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4901682645303296)
+### [State with slightly higher EM image quality](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4656384949878784)
