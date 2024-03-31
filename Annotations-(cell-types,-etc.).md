@@ -38,6 +38,18 @@ Here is the full list of annotations that can be posted to / found in this table
 - glia
   - trachea
 
+### fast neurotransmitter
+- cholinergic
+- GABAergic
+- glutamatergic
+
+### other neurotransmitter
+- dopaminergic
+- histaminergic
+- octopaminergic
+- serotonergic
+- tyraminergic
+
 ### soma side
 - soma on left
 - soma on midline
