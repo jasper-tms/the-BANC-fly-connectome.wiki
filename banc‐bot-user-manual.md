@@ -52,6 +52,12 @@ By including `neuron identity: ` in front of your annotation, @banc-bot will acc
 
 Neurons may have many names/identities. In fact, it's encouraged! Feel free to add the name that you or your lab uses for a neuron, even if that neuron has already been given one or more names by other members of the community.
 
+### Adding miscellaneous/freeform annotations
+Finally, you can upload absolutely anything you want about a neuron using the `freeform: ` keyword:
+- 114513, 127120, 1682! freeform: this cell has a really weird shape, I can't even tell if it's a neuron or a glia!
+
+If you find yourself using the same freeform annotation many times, you might want to ask on Slack for that annotation to be added as a standard annotation (see [[Annotations (cell types, etc.)]]) instead of a freeform one.
+
 ## `-`: Delete an annotation that you made
 These sorts of messages will delete an annotation on a neuron, if you're the one who made that annotation:
 - 720575941622740682- motor neuron
