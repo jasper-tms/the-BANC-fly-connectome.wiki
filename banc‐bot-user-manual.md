@@ -2,9 +2,13 @@
 
 To interact with the BANC's annotations effectively, it will help to first familiarize yourself with the current list of annotations we use, listed [here](Annotations-(cell-types,-etc.))
 
-@banc-bot is currently running in the #banc channel on the FlyWire Forum Slack workspace. You will be added to that channel when you're given access to the BANC dataset so that you also have access to @banc-bot.
+@banc-bot is currently running in the #banc channel on the FlyWire Forum Slack workspace. To access it:
+- Join us in the [FlyWire Forum](https://join.slack.com/t/flywire-forum/shared_invite/zt-d6pyjonk-uC7_kjcjU~8c64t~Qid~oQ) Slack workspace
+- Join the [#banc channel](https://app.slack.com/client/TMA25RFGX/C06HWL1UQL9)
+- Search for "banc-bot" in the Slack search bar and click on :bank: `banc-bot [APP]`
+- Send it the message "help" and you should get a welcome message. If so, you're good to go.
 
-## `Find` certain types of cells
+## `find`: Search for certain types of cells
 Example messages you can send to @banc-bot to test out the `find` feature:
 - find neck motor neuron
 - find neck motor neuron and soma on left
@@ -12,12 +16,12 @@ Example messages you can send to @banc-bot to test out the `find` feature:
 
 As shown in the examples, send the bot a message starting with the word "find" followed by the term you want to search for, or a combination of search terms separated by `and`, optionally with `not` to exclude some terms. You can use as many terms as you want separated by `and`s.
 
-Currently, you can't use `or` – for example if you want to search for all ascending OR descending neurons that have their soma on the left side, currently the best option is to do two searches one after the other: "find ascending and soma on left" and then "find descending and soma on left". If an `or` feature would help you, feel free to send Jasper a message on Slack about it and maybe he'll do it :)
+If you want to do an `or` search, e.g. find all ascending OR descending neurons that have their soma on the left side, currently the best option is to do two searches, one after the other: "find ascending and soma on left" and then "find descending and soma on left". This may be improved in the future.
 
 ## `?`: Get all available information about a cell
-Example messages you can send to @banc-bot to test out the `query annotations` feature:
-- 720575941622740682?
-- 720575941622740682??
+Example messages you can send to @banc-bot to test out annotation queries:
+- 720575941539792220?
+- 720575941539792220??
 - 110568, 107775, 3100?
 - 110568, 107775, 3100??
 
@@ -29,11 +33,11 @@ These 4 messages are all different ways of requesting information about a neuron
 ## `!`: Add a new annotation to a cell
 Annotations should be added to cells only after that have been proofread enough to be recognizable (for example, a neuron should probably have a cell body, a dendritic region, and an axon). If a cell doesn't look anywhere near proofread yet, consider making some edits to help it look more accurately reconstructed before adding an annotation.
 
-Example messages that show how to use the `add annotations` feature. (You could try running these exact commands, but they won't do anything because these cells already have these annotations):
-- 720575941622740682! motor neuron
+Example messages that show how to add annotations. (You _could_ try running these exact commands, but @banc-bot will just tell you that the cell already has this annotation):
+- 720575941539792220! motor neuron
 - 110568, 107775, 3100! motor neuron
 
-These examples mark a cell as a motor neuron. For many cells, you can use the first type of message where you provide the cell's segment ID. However, if that cell doesn't yet have an "anchor point" (e.g. a point in the nucleus table), the bot won't know where to put your annotation if you just provide a segment ID. Instead, @banc-bot will request that you provide a specific point at which to put the annotation. The point you use should be a point inside the large-diameter backbone of the neuron, which you're sure won't be cut off as proofreading continues.
+These examples mark a cell as a motor neuron. For many cells, you can use the first type of message where you provide the cell's segment ID. However, if that cell doesn't yet have an "anchor point" (e.g. a point in the neck connective table), the bot won't know where to put your annotation if you just provide a segment ID. Instead, @banc-bot will request that you provide a specific point at which to put the annotation, as shown in the second example message. The point you use should be a point inside the large-diameter backbone of the neuron, which you're sure won't be cut off as proofreading continues. (Do NOT right click on a neuron's mesh in 3D and then use the point you end up at – this point is often one pixel _outside_ the boundary of the neuron. Check in 2D that your point is in the neuron you want to annotate!)
 
 You'll need to add broad annotations first (like `sensory neuron`), after which you can add more specific annotations (like `chordotonal neuron`). For a complete description of the BANC's annotation hierarchy, check out our dedicated page on [[Annotations (cell types, etc.)]]. As an example, if you found [this claw chordotonal sensory neuron](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4807860200407040) and wanted to annotate it, you'd send @banc-bot the following messages (one at a time, waiting for a reply from the bot after each one):
 - 158012, 149966, 2921! sensory neuron
@@ -47,6 +51,7 @@ We are constantly expanding our list of annotations for the BANC. If you have a 
 ### Giving neurons names
 If you want to annotate a neuron's identity (it's "name"), you can do that by sending a message like:
 - 720575941460783117! neuron identity: DNx01
+- 122244, 92500, 2598! neuron identity: DNx01
 
 By including `neuron identity: ` in front of your annotation, @banc-bot will accept any text you put afterward. (Normally, @banc-bot only accepts text that's listed over on [[Annotations (cell types, etc.)]].) These `neuron identity: ` annotations are stored in the database slightly differently to keep them separate from the standard annotations, but you can still see these identity annotations like normal if you ask for `720575941460783117?` or `720575941460783117??` (but notice that in the response to the `??` message, you'll see that the `annotation_class` is `neuron identity` for this annotation).
 
@@ -56,7 +61,7 @@ Neurons may have many names/identities. In fact, it's encouraged! Feel free to a
 Finally, you can upload absolutely anything you want about a neuron using the `freeform: ` keyword:
 - 114513, 127120, 1682! freeform: this cell has a really weird shape, I can't even tell if it's a neuron or a glia!
 
-If you find yourself using the same freeform annotation many times, you might want to ask on Slack for that annotation to be added as a standard annotation (see [[Annotations (cell types, etc.)]]) instead of a freeform one.
+If you find yourself using the same freeform annotation many times, you might want to [ask on Slack](https://app.slack.com/client/TMA25RFGX/C06HWL1UQL9) for that annotation to be added as a standard annotation (see [[Annotations (cell types, etc.)]]) instead of a freeform one.
 
 ## `-`: Delete an annotation that you made
 These sorts of messages will delete an annotation on a neuron, if you're the one who made that annotation:
@@ -70,4 +75,4 @@ If you try to delete an annotation that someone else made, the bot won't delete 
 ## Miscellaneous
 - Jasper recorded a [demo of proofreading and annotating using @banc-bot](https://www.youtube.com/watch?v=9IXrXjh5jdw) (18 mins for the basics / 44 mins for the basics plus additional proofreading and annotation demonstrations)
 - @banc-bot's source code is available in the current GitHub repository, [here](https://github.com/jasper-tms/the-BANC-fly-connectome/blob/main/slackbots/annotation_bot.py). If you're interested in setting up your own slackbot to do something similar, instructions are written at the top of the source code that describe how to do it.
-- If you have suggestions for improvements or new feature requests, feel free to [open a new issue](https://github.com/jasper-tms/the-BANC-fly-connectome/issues) or post about it on the FlyWire Slack workspace to discuss it with other members of the community.
+- If you have suggestions for improvements or new feature requests, feel free to [open a new issue](https://github.com/jasper-tms/the-BANC-fly-connectome/issues) or post about it on the [FlyWire Forum](https://app.slack.com/client/TMA25RFGX/C06HWL1UQL9) to discuss it with other members of the community.
