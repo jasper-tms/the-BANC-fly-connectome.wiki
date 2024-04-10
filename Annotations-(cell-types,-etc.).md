@@ -1,3 +1,25 @@
+We currently store information about cells in a few different [CAVE tables](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord?middle_auth_url=global.daf-apis.com%2Fsticky_auth):
+- [cell_info](#cell_info): Cell type information.
+- [backbone_proofread](#backbone_proofread): Whether a neuron has received a first pass of proofreading to correct all major errors.
+- [neck_connective_y92500](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/neck_connective_y92500): Neurons that pass through the neck connective.
+- [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/peripheral_nerves) [_currently very incomplete_]: Neurons that pass through peripheral nerves (sensory and motor neurons).
+
+You can download the contents of any one table in python as a pandas DataFrame via:
+```python
+import banc
+from datetime import datetime, timezone
+client = banc.get_caveclient()
+df = client.materialize.live_live_query('put a table name here', datetime.now(timezone.utc))
+```
+
+You can download the contents of all the tables via
+```python
+import banc
+annotations_series = banc.lookup.all_annotations(group_by_segid=True)
+annotations_df = banc.lookup.all_annotations(group_by_segid=False)
+```
+
+
 ## cell_info
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/cell_info)
 
@@ -76,13 +98,12 @@ Here is the full list of annotations that can be posted to / found in this table
 - bilateral `(makes synaptic connections on both sides of the midplane)`
 - midplane `(all or nearly all branches stay near the midplane)`
 
-## proofreading_notes
-[Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/proofreading_notes)
+## backbone_proofread
+[Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/backbone_proofread)
 
-This table contains information about how well proofread a neuron is. The terms that this table currently accepts are:
-- `spans neck` (the neuron's branch in the neck connective is correctly continued all the way between the brain and the VNC)
-- `no major merge errors`
-- `backbone proofread` (the neuron has all of its major branches, and it doesn't have any large branches that belong to other neurons or glia)
-- `publication quality`
-
-Proofreaders can query and upload to this table easily via the Slack app [@banc-bot](banc‐bot-user-manual).
+Download this table's contents in python via the commands
+```python
+import banc
+from datetime import datetime, timezone
+proofread = banc.get_caveclient().materialize.live_live_query('backbone_proofread', datetime.now(timezone.utc)
+```
