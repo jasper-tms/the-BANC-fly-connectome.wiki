@@ -3,7 +3,7 @@
 - 3D segmentation to extract the shapes of neurons and other objects in the dataset was performed by [Zetta AI](https://zetta.ai).
 - The community proofreading and annotation effort is coordinated by [FlyWire](https://flywire.ai/banc).
 
-A manuscript describing the BANC is currently in preparation.
+A manuscript describing the BANC is currently in preparation, aiming to be finished by the end of 2024. During this phase, we are happily sharing the unpublished, work-in-progress dataset with all interested researchers, although use is currently subject to a publication embargo as we prepare our manuscript. See the links on this page to FlyWire for more information.
 
 ## Table of contents
 ### General information about the dataset
