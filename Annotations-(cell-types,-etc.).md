@@ -60,8 +60,15 @@ Here is the full list of annotations that can be posted to / found in this table
     - wing UM neuron
     - haltere UM neuron
     - abdominal UM neuron
-- glia
+- glia `(for examples of glial subtypes, see image below from Kremer et al. 2017 Glia)`
   - trachea
+  - astrocyte
+  - cortex glia
+  - ensheathing glia
+  - perineural glia
+  - subperineural glia  
+![image](https://github.com/jasper-tms/the-BANC-fly-connectome/assets/23616964/7705ec5d-27f9-475a-bfc0-356715422266)
+
 
 ### fast neurotransmitter
 - cholinergic
