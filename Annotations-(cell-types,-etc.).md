@@ -4,7 +4,10 @@ We currently store information about cells in a few different [CAVE tables](http
 - [neck_connective_y92500](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/neck_connective_y92500): Neurons that pass through the neck connective.
 - [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/peripheral_nerves) [_currently very incomplete_]: Neurons that pass through peripheral nerves (sensory and motor neurons).
 
-You can download the contents of any one table in python as a pandas DataFrame via:
+<details>
+<summary>Click here to see how to download tables using Python</summary>
+
+You can download the contents of any one table in python as a pandas DataFrame via this sort of command:
 ```python
 import banc
 from datetime import datetime, timezone
@@ -12,13 +15,13 @@ client = banc.get_caveclient()
 df = client.materialize.live_live_query('put a table name here', datetime.now(timezone.utc))
 ```
 
-You can download the contents of all the tables via
+You can download the contents of all the tables via this command:
 ```python
 import banc
 annotations_series = banc.lookup.all_annotations(group_by_segid=True)
 annotations_df = banc.lookup.all_annotations(group_by_segid=False)
 ```
-
+</details>
 
 ## cell_info
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/cell_info)
