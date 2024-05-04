@@ -104,9 +104,10 @@ Here is the full list of annotations that can be posted to / found in this table
 ## backbone_proofread
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/backbone_proofread)
 
-Download this table's contents in python via the commands
-```python
-import banc
-from datetime import datetime, timezone
-proofread = banc.get_caveclient().materialize.live_live_query('backbone_proofread', datetime.now(timezone.utc)
-```
+This table lists cells that have received a first pass of proofreading (usually between 5 and 60 minutes of work), meaning the overall morphology of the cell is expected to be correct. Many small branches may still be missing at this point, but future proofreading is not expected to radically alter the shape or connectivity of the neuron.
+
+## proofreading_notes
+This table contains additional text tags that have been placed on neurons in the process of proofreading. The table accepts a fixed list of terms:
+- thoroughly proofread `(a step up from "backbone_proofread" – this means nearly that you can assume that any future edits won't do anything more than add or subtract a small number of synapses / a few short thin branches)`
+- damaged `(damage to the nervous system has made it impossible to connect together all the major parts [e.g. axon, dendrite, cell body] of the cell)`
+- merge monster `(giant difficult-to-proofread objects that existed in the initial AI-generated segmentation and have not yet been split apart into realistic cells)`
