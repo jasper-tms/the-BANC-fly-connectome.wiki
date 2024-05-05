@@ -33,33 +33,24 @@ Proofreaders can query and upload to this table easily via the Slack app [@banc-
 Here is the full list of annotations that can be posted to / found in this table:
 
 ### primary class
-- sensory neuron
+- sensory neuron `(axon enters the central nervous system via a peripheral nerve to bring in signals from the body – see also the section below "body part innervated")`
   - chordotonal neuron
+    - Johnston's organ neuron
     - club chordotonal neuron
     - claw chordotonal neuron
     - hook chordotonal neuron
-  - bristle neuron
+  - bristle mechanosensory neuron
+    - bristle mechanosensory neuron at gustatory sensillum
   - hair plate neuron
   - campaniform sensillum neuron
+  - gustatory neuron
+  - thermosensory neuron
+  - hygrosensory neuron
 - central neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
-- motor neuron
-  - leg motor neuron
-    - T1 leg motor neuron
-    - T2 leg motor neuron
-    - T3 leg motor neuron
-  - neck motor neuron
-  - wing motor neuron
-  - haltere motor neuron
-  - abdominal motor neuron
-- efferent non-motor neuron
-  - UM neuron
-    - T1 leg UM neuron
-    - T2 leg UM neuron
-    - T3 leg UM neuron
-    - neck UM neuron
-    - wing UM neuron
-    - haltere UM neuron
-    - abdominal UM neuron
+- efferent `(has a cell body in the central nervous system & axon leaves through a peripheral nerve to innervate something in the body – see also the section below "body part innervated")`
+  - motor neuron `(a neuron that releases glutamate directly onto muscle fibers to cause them to them contract)` 
+  - efferent non-motor neuron
+    - UM neuron
 - glia `(for examples of glial subtypes, see image below from Kremer et al. 2017 Glia)`
   - trachea
   - astrocyte
@@ -68,7 +59,6 @@ Here is the full list of annotations that can be posted to / found in this table
   - perineural glia
   - subperineural glia  
 ![image](https://github.com/jasper-tms/the-BANC-fly-connectome/assets/23616964/7705ec5d-27f9-475a-bfc0-356715422266)
-
 
 ### fast neurotransmitter
 - cholinergic
@@ -107,6 +97,22 @@ Here is the full list of annotations that can be posted to / found in this table
 - unilateral `(all synaptic connections are on one side of the midplane)`
 - bilateral `(makes synaptic connections on both sides of the midplane)`
 - midplane `(all or nearly all branches stay near the midplane)`
+
+### body part innervated
+- innervates antenna
+- innervates proboscis
+- innervates retina
+- innervates retina
+- innervates ocelli
+- innervates neck
+- innervates leg
+  - innervates T1 leg
+  - innervates T2 leg
+  - innervates T3 leg
+- innervates wing
+- innervates haltere
+- innervates intestines
+- innervates spiracle
 
 ## backbone_proofread
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/backbone_proofread)
