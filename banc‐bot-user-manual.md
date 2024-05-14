@@ -1,4 +1,4 @@
-@banc-bot is a slackbot that makes it easy to interact with the BANC's annotations, e.g. labels that describe cell types, proofreading status, etc in the dataset. Interacting with @banc-bot involves simply typing messages to it in a Slack direct message. This manual will tell you everything you need to know about how to chat with the bot to get the information you want or to post new annotations yourself. (@banc-bot doesn't run anything fancy like GPT to help interpret your messages, instead it only recognizes messages that fit the patterns listed below.)
+@banc-bot is a slackbot that makes it easy to interact with the BANC's annotations, e.g. labels that describe cell types, proofreading status, etc in the dataset. Interacting with @banc-bot involves simply typing messages to it in a Slack direct message. This manual will tell you everything you need to know about how to chat with the bot to get the information you want or to post new annotations yourself. (@banc-bot doesn't use anything fancy like GPT to help interpret your messages, instead it only recognizes messages that fit the patterns listed below.)
 
 To interact with the BANC's annotations effectively, it will help to first familiarize yourself with the current list of annotations we use, listed [here](Annotations-(cell-types,-etc.))
 
@@ -71,6 +71,17 @@ These sorts of messages will delete an annotation on a neuron, if you're the one
 These look just like the `!` commands used to add annotations, but with a `-` (minus sign) instead.
 
 If you try to delete an annotation that someone else made, the bot won't delete it but instead will tell you who made the annotation so you can contact them and ask them to delete the annotation if you want to.
+
+
+## `todo`: Get cells to work on
+Warning: This is a fairly new feature that still has some room for improvement! Please feel free to provide feedback if you have suggestions about ways to change/improve it. 
+
+The goal of this command is to allow users to get a short list of cells that need attention – "need attention" can be defined in many different ways, so we provide a few different types of `todo` commands.
+
+- Send the bot the message `todo help` to get a list of all the different available types of `todo` commands, each of which allow you to ask for cells from a particular region of the dataset.
+- For example `todo gng` will give you cells to proofread from the gnathal ganglion (GNG). You will see that `gng` is an option because it is listed in the `todo help` command. You can try running similar commands replacing `gng` with other search names that you see from the help command.
+
+---
 
 ## Miscellaneous
 - Jasper recorded a [demo of proofreading and annotating using @banc-bot](https://www.youtube.com/watch?v=9IXrXjh5jdw) (18 mins for the basics / 44 mins for the basics plus additional proofreading and annotation demonstrations)
