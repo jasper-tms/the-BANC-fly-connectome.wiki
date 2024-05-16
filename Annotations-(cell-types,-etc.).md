@@ -49,8 +49,8 @@ Here is the full list of annotations that can be posted to / found in this table
 - central neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
 - efferent `(has a cell body in the central nervous system & axon leaves through a peripheral nerve to innervate something in the body – see also the section below "body part innervated")`
   - motor neuron `(a neuron that releases glutamate directly onto muscle fibers to cause them to them contract)` 
-  - efferent non-motor neuron
-    - UM neuron
+  - UM neuron `(unpaired median neuron – an efferent neuron with its soma on the midline, typically octopaminergic)`
+  - endocrine
 - glia `(for examples of glial subtypes, see image below from Kremer et al. 2017 Glia)`
   - trachea
   - astrocyte
@@ -105,6 +105,7 @@ Here is the full list of annotations that can be posted to / found in this table
 - innervates retina
 - innervates ocelli
 - innervates neck
+- innervates corpus cardiacum
 - innervates leg
   - innervates T1 leg
   - innervates T2 leg
