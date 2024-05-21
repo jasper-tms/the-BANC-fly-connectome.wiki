@@ -112,8 +112,8 @@ Here is the full list of annotations that can be posted to / found in this table
   - innervates T3 leg
 - innervates wing
 - innervates haltere
-- innervates intestines
 - innervates spiracle
+- innervates abdomen
 
 ## backbone_proofread
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/backbone_proofread)
