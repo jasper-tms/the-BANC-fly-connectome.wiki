@@ -20,7 +20,7 @@ These links use spelunker, the version of neuroglancer we will use for the BANC,
   - Press `c` to enter multicut (split) mode
   - `Ctrl+click` to put some red points down
   - Press `g` to switch to blue point mode
-  - `Ctrl+click" to put some blue points down
+  - `Ctrl+click` to put some blue points down
   - Press `enter` to submit the split
 - Find path
   - Press `f` to enter find path mode
