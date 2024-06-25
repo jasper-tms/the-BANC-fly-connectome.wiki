@@ -43,6 +43,7 @@ Here is the full list of annotations that can be posted to / found in this table
     - bristle mechanosensory neuron at gustatory sensillum
   - hair plate neuron
   - campaniform sensillum neuron
+  - olfactory receptor neuron
   - gustatory neuron
   - thermosensory neuron
   - hygrosensory neuron
