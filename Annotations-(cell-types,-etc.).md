@@ -104,6 +104,7 @@ Here is the full list of annotations that can be posted to / found in this table
 
 ### body part innervated
 - innervates antenna
+- innervates maxillary palp
 - innervates proboscis
 - innervates retina
 - innervates retina
