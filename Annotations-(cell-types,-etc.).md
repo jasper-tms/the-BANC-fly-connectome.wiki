@@ -356,8 +356,6 @@ Here is the full list of annotations that can be posted to / found in this table
 ### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC via the neck connective)`
 - ascending `(axon goes from the VNC to the brain via the neck connective)`
-- local `(all synaptic inputs and outputs are within one neuropil)`
-- intersegmental `(makes synaptic connections in multiple segments of the VNC)`
 
 ### left-right projection pattern
 - unilateral `(all synaptic connections are on one side of the midplane)`
