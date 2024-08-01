@@ -343,7 +343,7 @@ Here is the full list of annotations that can be posted to / found in this table
 - soma on midline
 - soma on right
 
-### soma segment
+### soma region
 - soma in brain
   - soma in central brain
   - soma in optic lobe
