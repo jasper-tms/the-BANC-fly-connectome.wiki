@@ -363,10 +363,10 @@ Here is the full list of annotations that can be posted to / found in this table
 - midplane `(all or nearly all branches stay near the midplane)`
 
 ### body part innervated
+Note that these annotations can apply to both sensory neurons and motor neurons
 - innervates antenna
 - innervates maxillary palp
 - innervates proboscis
-- innervates retina
 - innervates retina
 - innervates ocelli
 - innervates neck
@@ -374,12 +374,68 @@ Here is the full list of annotations that can be posted to / found in this table
 - innervates corpus allatum
 - innervates leg
   - innervates T1 leg
+    - innervates thorax
+    - innervates thorax-coxa joint
+    - innervates coxa
+    - innervates coxa-trochanter joint
+    - innervates trochanter
+    - innervates femur
+    - innervates femur-tibia joint
+    - innervates tibia
+    - innervates tarsus
   - innervates T2 leg
+    - innervates thorax
+    - innervates thorax-coxa joint
+    - innervates coxa
+    - innervates coxa-trochanter joint
+    - innervates trochanter
+    - innervates femur
+    - innervates femur-tibia joint
+    - innervates tibia
+    - innervates tarsus
   - innervates T3 leg
+    - innervates thorax
+    - innervates thorax-coxa joint
+    - innervates coxa
+    - innervates coxa-trochanter joint
+    - innervates trochanter
+    - innervates femur
+    - innervates femur-tibia joint
+    - innervates tibia
+    - innervates tarsus
 - innervates wing
 - innervates haltere
 - innervates spiracle
 - innervates abdomen
+
+### muscle innervated
+These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_](https://fanc.community/Connectomic-reconstruction-of-a-female-Drosophila-ventral-nerve-cord-%28Azevedo%2C-Lesser%2C-Phelps%2C-Mark-et-al.-2024-Nature%29)
+- innervates tergopleural promotor
+- innervates pleural promotor
+- innervates pleural remotor and abductor
+- innervates sternal anterior rotator
+- innervates sternal posterior rotator
+- innervates sternal adductor
+- innervates tergotrochanter extensor
+- innervates sternotrochanter extensor
+- innervates trochanter extensor
+- innervates trochanter flexor
+- innervates accessory trochanter flexor
+- innervates femur reductor
+- innervates tibia extensor
+- innervates tibia flexor
+- innervates accessory tibia flexor
+- innervates tarsus depressor
+- innervates tarsus retro depressor
+- innervates tarsus levator muscle
+- innervates long tendon muscle 2
+- innervates long tendon muscle 1
+- innervates indirect flight muscle
+  - innervates dorsal longitudinal muscle
+  - innervates dorsoventral muscle
+- innervates wing steering muscle
+- innervates wing tension muscle
+
 
 ## backbone_proofread
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/backbone_proofread)
