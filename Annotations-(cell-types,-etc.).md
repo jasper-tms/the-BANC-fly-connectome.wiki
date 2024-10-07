@@ -428,8 +428,9 @@ These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_
 - innervates tarsus depressor
 - innervates tarsus retro depressor
 - innervates tarsus levator muscle
-- innervates long tendon muscle 2
-- innervates long tendon muscle 1
+- innervates long tendon muscle
+  - innervates long tendon muscle 2
+  - innervates long tendon muscle 1
 - innervates indirect flight muscle
   - innervates dorsal longitudinal muscle
   - innervates dorsoventral muscle
