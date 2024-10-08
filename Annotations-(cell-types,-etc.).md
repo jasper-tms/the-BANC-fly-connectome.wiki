@@ -427,7 +427,7 @@ These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_
 - innervates accessory tibia flexor
 - innervates tarsus depressor
 - innervates tarsus retro depressor
-- innervates tarsus levator muscle
+- innervates tarsus levator
 - innervates long tendon muscle
   - innervates long tendon muscle 2
   - innervates long tendon muscle 1
