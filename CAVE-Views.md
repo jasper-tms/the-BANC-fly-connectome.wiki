@@ -1,6 +1,6 @@
 This page describes the views created in `brain_and_nerve_cord`. Views are automatically materialized by CAVE.
 
-Some of these views are intended for analysis and be queries with CAVEclient. Others are intended to be used with the Google SQL Export function o
+Some of these views are intended for analysis and be queries with CAVEclient. Others are intended to be used with the Google SQL Export function or `dump_csv_table` endpoint in the materialization engine.
 
 ## somas_v1
 
