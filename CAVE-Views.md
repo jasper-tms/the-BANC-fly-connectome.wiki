@@ -1,8 +1,12 @@
 This page describes the views created in `brain_and_nerve_cord`. Views are automatically materialized by CAVE.
 
+Some of these views are intended for analysis and be queries with CAVEclient. Others are intended to be used with the Google SQL Export function o
+
 ## somas_v1
 
-`somas_v1a` includes representative points defined by the centroid of the bounding box. `somas_v1b` corrects this in cases where the point is incorrect.
+`somas_v1` consists of a _correct_ view of somas where the representative points are associated with the correct neurons.
+`somas_v1a` includes representative points defined by the centroid of the bounding box.
+`somas_v1b` corrects this in cases where the point from `somas_v1a` does not land on the right neuron.
 
 ```sql
 CREATE VIEW somas_v1 AS
@@ -20,4 +24,30 @@ SELECT somas_v1a.id,
      LEFT JOIN somas_v1b__wclee_fly_cns_001 ON ((somas_v1b.id = somas_v1b__wclee_fly_cns_001.id)));
 ```
 
+## synapses_v1_human_readable
+
+`synapses_v1_human_readable` contains the entire `synapses` table, with the use of PostGIS functions to extract human readable values from the [WKB](http://postgis.net/workshops/postgis-intro/glossary.html#term-WKB).
+
+```sql
+CREATE VIEW synapses_v1_human_readable AS
+SELECT a.id AS synapse_id,
+  ST_X(a.pre_pt_position) AS pre_pt_x,
+  ST_Y(a.pre_pt_position) AS pre_pt_y,
+  ST_Z(a.pre_pt_position) AS pre_pt_z,
+  ST_X(a.post_pt_position) AS post_pt_x,
+  ST_Y(a.post_pt_position) AS post_pt_y,
+  ST_Z(a.post_pt_position) AS post_pt_z,
+  ROUND(ST_X(a.ctr_pt_position)) AS ctr_pt_x,
+  ROUND(ST_Y(a.ctr_pt_position)) AS ctr_pt_y,
+  ROUND(ST_Z(a.ctr_pt_position)) AS ctr_pt_z,
+  a.size AS size,
+  b.pre_pt_supervoxel_id AS pre_pt_supervoxel_id,
+  b.pre_pt_root_id AS pre_pt_root_id,
+  b.post_pt_supervoxel_id AS post_pt_supervoxel_id,
+  b.post_pt_root_id AS post_pt_root_id
+FROM synapses_v1 AS a
+JOIN synapses_v1__wclee_fly_cns_001 AS b
+ON a.id = b.id
+WHERE a.valid IS true;
+```
 
