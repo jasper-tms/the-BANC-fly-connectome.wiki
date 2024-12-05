@@ -34,9 +34,10 @@ Each raw image from the microscope is 2048x2048 pixels * 16-bits per pixel -> 8.
 - The other 7000 z indices (99.86%) contain data. Indices listed below are missing some fraction of the data for that section.
   - 19 z indices (0.27%) have no data for either the brain or the VNC
     - 11 missing brain: 914, 1462, 5841, 5849, 5888, 5896, 5916, 6207, 6208, 6209, 6210
-    - 8 missing VNC: 874, 2784, 2822, 3064, 3102, 4566, 5840, 5935
-  - An additional TODO z indices (TODO%) are missing some fraction of brain and/or VNC data.
-  - The remaining TODO z indices (TODO%) were collected and imaged successfully with no data loss.
+    - 8 missing VNC: 874, 2784, 2822, 3064, 3102, 4566, 5840
+  - An additional 12 z indices (0.17%) are missing some fraction of brain and/or VNC data.
+    - 2828, 2860, 2912, 2986, 3054, 3080, 3586, 3605, 3833, 4648, 4768, 5935
+  - The remaining 6970 z indices (99.57%) were collected and imaged successfully with no data loss.
 
 ## Alignment to microCT scan
 Slicing tissue into thin sections and then computationally aligning the sections back together often produces some distortions, i.e. the shape of an aligned EM dataset might not exactly match the shape of the original intact tissue. To determine whether any significant distortions were introduced during the BANC's alignment, we compared the shape of the aligned EM dataset to the shape of the intact tissue as captured by an [X-ray scan](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/Sample-choice-and-tissue-preparation#x-ray-scanning).
