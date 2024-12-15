@@ -51,3 +51,22 @@ ON a.id = b.id
 WHERE a.valid IS true;
 ```
 
+## synapses_v1_backbone_proofread_counts
+
+`synapses_v1_backbone_proofread_counts` contains the pairwise synapse counts between neruons in `backbone_proofread`.
+Counts are directional (from `pre` to `post`).
+
+```sql
+CREATE VIEW synapses_v1_backbone_proofread_counts AS
+SELECT syn.pre_pt_root_id, syn.post_pt_root_id, COUNT(*)
+FROM synapses_v1__wclee_fly_cns_001 AS syn
+INNER JOIN backbone_proofread__wclee_fly_cns_001 AS bpm1
+ON syn.pre_pt_root_id = bpm1.pt_root_id
+INNER JOIN backbone_proofread__wclee_fly_cns_001 AS bpm2
+ON syn.post_pt_root_id = bpm2.pt_root_id
+INNER JOIN backbone_proofread AS bp1
+ON bpm1.id = bp1.id AND bp1.proofread = True AND bp1.valid = True
+INNER JOIN backbone_proofread AS bp2
+ON bpm2.id = bp2.id AND bp2.proofread = True AND bp2.valid = True
+GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
+```
