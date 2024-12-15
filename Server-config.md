@@ -9,3 +9,5 @@ A single [certbot](https://certbot.eff.org) certificate is expanded when adding 
 ```
 certbot --expand --nginx -d banc.community -d ng.banc.community -d ngl.banc.community -d fanc.community -d www.fanc.community -d ng.fanc.community -d ngstate.fanc.community -d paper.banc.community -d ngstate.banc.community
 ```
+
+Existing SSL certificates can be shown with `sudo certbot certificates`.
