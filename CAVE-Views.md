@@ -58,7 +58,7 @@ Counts are directional (from `pre` to `post`).
 
 ```sql
 CREATE VIEW synapses_v1_backbone_proofread_counts AS
-SELECT syn.pre_pt_root_id, syn.post_pt_root_id, COUNT(*)
+SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
 FROM synapses_v1__wclee_fly_cns_001 AS syn
 INNER JOIN backbone_proofread__wclee_fly_cns_001 AS bpm1
 ON syn.pre_pt_root_id = bpm1.pt_root_id
