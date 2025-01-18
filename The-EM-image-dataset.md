@@ -31,11 +31,11 @@ Each raw image from the microscope is 2048x2048 pixels * 16-bits per pixel -> 8.
 - 10 of the total 7010 z indices (0.14%) have no data due to the section being lost: z indices 856, 885, 3755, 5746, 5772, 5778, 5793, 5801, 5822, 5869
   - One of these losses (z=3755) was due to the section being collected onto the wrong location on the GridTape (not over the slot) and so it couldn't be imaged with transmission EM.
   - The other 9 losses were due to the support film rupturing after section collection but before the section could be imaged.
-- An additional 30 z indices (0.43%) have partial data loss
-  - 11 z indices are missing all images for the brain: 914, 1462, 5841, 5849, 5888, 5896, 5916, 6207, 6208, 6209, 6210
+- An additional 26 z indices (0.37%) have partial data loss
+  - 7 z indices are missing all images for the brain: 914, 1462, 5841, 5849, 5888, 5896, 5916
   - 7 z indices are missing all images for the VNC: 874, 2784, 2822, 3064, 3102, 4566, 5840
   - 12 z indices are missing a fraction of brain and/or VNC images: 2828, 2860, 2912, 2986, 3054, 3080, 3586, 3605, 3833, 4648, 4768, 5935
-- The remaining 6970 z indices (99.43%) were collected and imaged successfully with no data loss.
+- The remaining 6974 z indices (99.5%) were collected and imaged successfully with no data loss.
 
 ## Alignment to microCT scan
 Slicing tissue into thin sections and then computationally aligning the sections back together often produces some distortions, i.e. the shape of an aligned EM dataset might not exactly match the shape of the original intact tissue. To determine whether any significant distortions were introduced during the BANC's alignment, we compared the shape of the aligned EM dataset to the shape of the intact tissue as captured by an [X-ray scan](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/Sample-choice-and-tissue-preparation#x-ray-scanning).
