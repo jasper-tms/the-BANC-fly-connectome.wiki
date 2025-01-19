@@ -1,3 +1,5 @@
+This phase of the project was led by [Minsu Kim](https://www.linkedin.com/in/mindy-minsu-kim/). Generating this beautiful sample was a heroic effort by Minsu, done largely during the lockdown/isolation phase of the COVID-19 pandemic.
+
 ## Fly information
 - Species: Drosophila melanogaster
 - Genotype: Progeny of a cross between a female Canton-S fly and a male w1118 fly
