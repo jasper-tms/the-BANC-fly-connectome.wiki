@@ -7,9 +7,10 @@ This phase of the project was led by [Jasper Phelps](http://jasper.science/) and
 
 ## General geometry
 - The brain can be seen in z indices 0 through 6206.
-- The ventral nerve cord can be seen in z indices 1438 through 7009. (Peripheral nerves exiting the ventral nerve cord can be seen down to z index 640.)
+- The ventral nerve cord can be seen in z indices 1438 through 7009.
+  - Peripheral nerves exiting the ventral nerve cord can be seen down to z index 640.
 - The neck connective can be seen in z indices ~2350 through ~3280.
-- As you go from lower z indices to higher indices, you go from the fly's ventral side to its dorsal side, i.e. z index 0 shows the most ventral part of the nervous system and z index 7009 shows the most dorsal part.
+- z index 0 shows the most ventral part of the nervous system and z index 7009 shows the most dorsal part.
 
 
 ## Dataset size
