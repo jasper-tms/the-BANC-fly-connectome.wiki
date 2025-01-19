@@ -7,11 +7,14 @@ A manuscript describing the BANC is currently in preparation, aiming to be finis
 
 ## Table of contents
 ### General information about the dataset
-- [[Sample choice and tissue preparation]]
-- [[The EM image dataset]]
-- [[Automated segmentation]]
+Generating the BANC connectome required 5 main phases that each took roughly 1 year:
+- 2020: Sample preparation ([read details](Sample-choice-and-tissue-preparation))
+- 2021: Serial sectioning and electron microscope imaging ([read details](The-EM-image-dataset))
+- 2022: Image alignment
+- 2023: Automated reconstruction of cells & synapses ([read details](Automated-segmentation))
+- 2024: Proofreading and annotation (see [FlyWire-BANC homepage](https://flywire.ai/banc))
 
-### Connectome proofreading and annotation
+### Resources for connectome proofreading and annotation
 - [[Proofreading training materials]]
 - [[Neuroglancer states for proofreading]]
 - [[Annotations (cell types, etc.)]]
