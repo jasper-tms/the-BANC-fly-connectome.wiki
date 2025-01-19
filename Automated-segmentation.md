@@ -1,3 +1,5 @@
+This phase of the project was led by [Zetta AI](https://zetta.ai/).
+
 ## Whole dataset segmentation
 Details to come, but largely this followed segmentation approaches previously applied in FAFB and FANC.
 
