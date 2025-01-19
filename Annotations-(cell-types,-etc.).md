@@ -357,6 +357,9 @@ Here is the full list of annotations that can be posted to / found in this table
 - descending `(axon comes from the brain to the VNC via the neck connective)`
 - ascending `(axon goes from the VNC to the brain via the neck connective)`
 - leg local `(arbor is entirely within one leg's neuromere, or within the left+right neuromeres for a left+right leg pair)`
+  - T1 leg local
+  - T2 leg local
+  - T3 leg local
 
 ### left-right projection pattern
 - unilateral `(all synaptic connections are on one side of the midplane)`
@@ -366,6 +369,11 @@ Here is the full list of annotations that can be posted to / found in this table
 ### body part innervated
 Note that these annotations can apply to both sensory neurons and motor neurons
 - innervates antenna
+  - innervates scape
+  - innervates pedicel
+  - innervates funiculus
+    - innervates sacculus
+  - innervates arista
 - innervates maxillary palp
 - innervates proboscis
 - innervates retina
