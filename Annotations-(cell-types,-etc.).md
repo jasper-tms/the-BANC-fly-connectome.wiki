@@ -356,6 +356,7 @@ Here is the full list of annotations that can be posted to / found in this table
 ### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC via the neck connective)`
 - ascending `(axon goes from the VNC to the brain via the neck connective)`
+- leg local `(arbor is entirely within one leg's neuromere, or within the left+right neuromeres for a left+right leg pair)`
 
 ### left-right projection pattern
 - unilateral `(all synaptic connections are on one side of the midplane)`
