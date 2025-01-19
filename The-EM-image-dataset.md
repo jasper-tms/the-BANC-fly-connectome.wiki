@@ -3,7 +3,7 @@ This phase of the project was led by [Jasper Phelps](http://jasper.science/) and
 ## Dataset generation
 - The sample (see [[Sample choice and tissue preparation]]) was cut into 7010 serial sections, each around 45nm in thickness, and collected onto a single 7500-slot reel of [GridTape](https://luxel.com/gridtape/).
 - These tissue sections were imaged with a custom GridTape-compatible transmission electron microscope at a lateral resolution of about 4nm. The size of each voxel is therefore about 4nm x 4nm x 45nm. Interested readers can find additional info on [[Details on imaging]]. 
-- The images were aligned into a 3D volume with a pipeline based on [AlignTK](http://github.com/htem/aligntk).
+- The images were initially aligned into a 3D volume with a pipeline based on [AlignTK](http://github.com/htem/aligntk), then alignment was refined with a deep learning approach developed by Zetta AI.
 
 ## General geometry
 - The brain can be seen in z indices 0 through 6206.
