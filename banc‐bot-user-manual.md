@@ -42,7 +42,7 @@ After this, you can start posting information about the cell via messages like t
 
 These examples annotate a cell as a motor neuron. You can use the first type of message where you provide the cell's segment ID if the cell has already been marked as `backbone proofread`, or already has a point in one of the other "anchor point" tables like `neck_connective`. However if the cell you're trying to annotated doesn't yet have an "anchor point", the bot won't know where to put your annotation if you just provide a segment ID. Instead, @banc-bot will request that you provide a specific point at which to put the annotation, as shown in the second example message above. 
 
-For a complete list of the "standard" annotations we have in the BANC, check out our dedicated page on [[Annotations (cell types, etc.)]]. As an example, if you found [this claw chordotonal sensory neuron](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4807860200407040) and wanted to annotate it, you'd send @banc-bot the following messages (one at a time, waiting for a reply from the bot after each one):
+For a complete list of the "standard" annotations we have in the BANC, check out our dedicated page on [[Annotations (cell types, etc.)]]. As an example, if you found [this claw chordotonal sensory neuron](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/5869652417708032) and wanted to annotate it, you'd send @banc-bot the following messages (one at a time, waiting for a reply from the bot after each one):
 - 158012, 149966, 2921! backbone proofread
 - 720575941507004194! claw chordotonal neuron
 
