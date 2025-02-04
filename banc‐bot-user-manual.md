@@ -11,10 +11,12 @@ To interact with the BANC's annotations effectively, it will help to first famil
 ## `find`: Search for certain types of cells
 Example messages you can send to @banc-bot to test out the `find` feature:
 - find neck motor neuron
+- findids neck motor neuron
+- findnum neck motor neuron
 - find neck motor neuron and soma on left
 - find neck motor neuron and soma on left and not soma in VNC
 
-As shown in the examples, send the bot a message starting with the word "find" followed by the term you want to search for, or a combination of search terms separated by `and`, optionally with `not` to exclude some terms. You can use as many terms as you want separated by `and`s.
+As shown in the examples, send the bot a message starting with the word "find" followed by the term you want to search for, or a combination of search terms separated by `and`, optionally with `not` to exclude some terms. You can use as many terms as you want separated by `and`s. If you use `findids` you'll get a list of segment IDs instead of a neuroglancer link. If you use `findnum` you'll get only the number of matching cells but not their IDs or a link.
 
 If you want to do an `or` search, e.g. find all ascending OR descending neurons that have their soma on the left side, currently the best option is to do two searches, one after the other: "find ascending and soma on left" and then "find descending and soma on left". This may be improved in the future.
 
