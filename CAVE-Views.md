@@ -55,7 +55,7 @@ WHERE a.valid IS true;
 
 `synapses_v1_backbone_proofread_counts` contains the pairwise synapse counts between neruons in `backbone_proofread`.
 Counts are directional (from `pre` to `post`).
-Note: backbone_proofread may contain multiple entries for the same `root_id`
+Note: backbone_proofread may contain multiple entries for the same `root_id`, which the inner selects are used to filter out.
 
 ```sql
 CREATE VIEW synapses_v1_backbone_proofread_counts AS
