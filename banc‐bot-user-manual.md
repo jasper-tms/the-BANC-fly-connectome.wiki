@@ -31,29 +31,31 @@ These 4 messages are all different ways of requesting information about a neuron
 - You can use one `?` to request a basic list of annotations on the neuron, or you can use two `??` to request the neuron's annotations with additional details (e.g. when each annotation was posted, who posted it, which CAVE table it comes from).
 
 ## `!`: Add a new annotation to a cell
-Annotations should be added to cells only after that have been proofread enough to be recognizable (for example, a neuron should probably have a cell body, a dendritic region, and an axon). If a cell doesn't look anywhere near proofread yet, consider making some edits to help it look more accurately reconstructed before adding an annotation.
+Annotations should be added to cells only after the cell has been proofread enough to be recognizable – for example, a neuron should probably have a cell body, a dendritic region, and an axonal region. If a cell doesn't look anywhere near proofread yet, consider making some edits to help it look more accurately reconstructed before adding an annotation. Once a neuron is proofread to be in decent shape, you will often want to start by marking a cell as proofread via a message that looks like:
+- 110568, 107775, 3100! backbone proofread
 
-Example messages that show how to add annotations. (You _could_ try running these exact commands, but @banc-bot will just tell you that the cell already has this annotation):
+where the point coordinate you choose _must_ be a point inside the large-diameter backbone of the neuron, which you're sure won't be cut off as proofreading continues. (For example `110568, 107775, 3100` in the message above – [view that location in neuroglancer](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/5475667014582272).) **IMPORTANT: Do NOT right click on a neuron's mesh in 3D and then use the point you end up at – this point is often one pixel _outside_ the boundary of the neuron. Check in 2D that your point is right in the center of a thick branch of the neuron you want to annotate!**
+
+After this, you can start posting information about the cell via messages like the following  ones – you could try running these exact commands as a test, but @banc-bot will just tell you that the cell already has this annotation:
 - 720575941539792220! motor neuron
 - 110568, 107775, 3100! motor neuron
 
-These examples mark a cell as a motor neuron. For many cells, you can use the first type of message where you provide the cell's segment ID. However, if that cell doesn't yet have an "anchor point" (e.g. a point in the neck connective table), the bot won't know where to put your annotation if you just provide a segment ID. Instead, @banc-bot will request that you provide a specific point at which to put the annotation, as shown in the second example message. The point you use should be a point inside the large-diameter backbone of the neuron, which you're sure won't be cut off as proofreading continues. (Do NOT right click on a neuron's mesh in 3D and then use the point you end up at – this point is often one pixel _outside_ the boundary of the neuron. Check in 2D that your point is in the neuron you want to annotate!)
+These examples annotate a cell as a motor neuron. You can use the first type of message where you provide the cell's segment ID if the cell has already been marked as `backbone proofread`, or already has a point in one of the other "anchor point" tables like `neck_connective`. However if the cell you're trying to annotated doesn't yet have an "anchor point", the bot won't know where to put your annotation if you just provide a segment ID. Instead, @banc-bot will request that you provide a specific point at which to put the annotation, as shown in the second example message above. 
 
-You'll need to add broad annotations first (like `sensory neuron`), after which you can add more specific annotations (like `chordotonal neuron`). For a complete description of the BANC's annotation hierarchy, check out our dedicated page on [[Annotations (cell types, etc.)]]. As an example, if you found [this claw chordotonal sensory neuron](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4807860200407040) and wanted to annotate it, you'd send @banc-bot the following messages (one at a time, waiting for a reply from the bot after each one):
-- 158012, 149966, 2921! sensory neuron
-- 158012, 149966, 2921! chordotonal neuron
-- 158012, 149966, 2921! claw chordotonal neuron
+For a complete list of the "standard" annotations we have in the BANC, check out our dedicated page on [[Annotations (cell types, etc.)]]. As an example, if you found [this claw chordotonal sensory neuron](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4807860200407040) and wanted to annotate it, you'd send @banc-bot the following messages (one at a time, waiting for a reply from the bot after each one):
+- 158012, 149966, 2921! backbone proofread
+- 720575941507004194! claw chordotonal neuron
 
-You'd then want to ask the bot `158012, 149966, 2921?` or `158012, 149966, 2921??` to see your three annotations.
+The second message would actually add 3 annotations to the cell: `sensory neuron`, `chordotonal neuron`, and finally `claw chordotonal neuron` (as determined by the standard annotation hierarchy). After successfully posting these annotations, you can ask the bot `720575941507004194?` or `720575941507004194??` to see all the annotations that are now on this cell.
 
-We are constantly expanding our list of annotations for the BANC. If you have a suggestion of something to add to what's currently listed on [[Annotations (cell types, etc.)]], which @banc-bot would then recognize, definitely post about it in the FlyWire Slack to see what everyone thinks and get your annotation added!
+We are constantly expanding our list of standard annotations for the BANC. If you have a suggestion of something to add to what's currently listed on [[Annotations (cell types, etc.)]], which @banc-bot would then recognize, definitely post about it in the FlyWire Slack to see what everyone thinks and get your annotation added!
 
 ### Giving neurons names
-If you want to annotate a neuron's identity (it's "name"), you can do that by sending a message like:
+If you want to annotate a neuron's identity (it's "name"), something that isn't in our list of standard annotations, you can do that by sending a message like:
 - 720575941460783117! neuron identity: DNx01
 - 122244, 92500, 2598! neuron identity: DNx01
 
-By including `neuron identity: ` in front of your annotation, @banc-bot will accept any text you put afterward. (Normally, @banc-bot only accepts text that's listed over on [[Annotations (cell types, etc.)]].) These `neuron identity: ` annotations are stored in the database slightly differently to keep them separate from the standard annotations, but you can still see these identity annotations like normal if you ask for `720575941460783117?` or `720575941460783117??` (but notice that in the response to the `??` message, you'll see that the `annotation_class` is `neuron identity` for this annotation).
+By including `neuron identity: ` in front of your annotation, @banc-bot will accept any text you put afterward. (Otherwise, @banc-bot only accepts text that's listed over on [[Annotations (cell types, etc.)]].) These `neuron identity: ` annotations are stored in the database slightly differently to keep them separate from the standard annotations, but you can still see these identity annotations like normal if you ask for `720575941460783117?` or `720575941460783117??` (but notice that in the response to the `??` message, you'll see that the `annotation_class` is `neuron identity` for this annotation).
 
 Neurons may have many names/identities. In fact, it's encouraged! Feel free to add the name that you or your lab uses for a neuron, even if that neuron has already been given one or more names by other members of the community.
 
@@ -61,7 +63,7 @@ Neurons may have many names/identities. In fact, it's encouraged! Feel free to a
 Finally, you can upload absolutely anything you want about a neuron using the `freeform: ` keyword:
 - 114513, 127120, 1682! freeform: this cell has a really weird shape, I can't even tell if it's a neuron or a glia!
 
-If you find yourself using the same freeform annotation many times, you might want to [ask on Slack](https://app.slack.com/client/TMA25RFGX/C06HWL1UQL9) for that annotation to be added as a standard annotation (see [[Annotations (cell types, etc.)]]) instead of a freeform one.
+If you find yourself using the same freeform annotation many times, it would be great if you pause and [ask on Slack](https://app.slack.com/client/TMA25RFGX/C06HWL1UQL9) for that annotation to be added as a standard annotation (see [[Annotations (cell types, etc.)]]) instead of continuing to use it as a freeform one.
 
 ## `-`: Delete an annotation that you made
 These sorts of messages will delete an annotation on a neuron, if you're the one who made that annotation:
