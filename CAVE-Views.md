@@ -83,22 +83,23 @@ GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
 
 ```sql
 CREATE VIEW synapses_v1_neuron_region AS
-SELECT COALESCE(a.tag, b.tag) AS region,
-COALESCE(a.pre_pt_root_id, [b.post](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/CAVE-Views/b.post)_pt_root_id) AS root_id,
+SELECT
+COALESCE(a.pre_pt_root_id, b.post_pt_root_id) AS root_id,
+COALESCE(a.tag, b.tag) AS region,
 COALESCE(a.n, 0) AS pre_n,
 COALESCE(b.n, 0) AS post_n
 FROM
     (SELECT syn_pre.pre_pt_root_id AS pre_pt_root_id, region.tag AS tag, COUNT(*) AS n
 FROM synapses_v1__wclee_fly_cns_001 AS syn_pre
-INNER JOIN synapses_v1_regions_test AS region ON syn_[pre.id](http://pre.id/) = [region.target](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/CAVE-Views/region.target)_id
+INNER JOIN synapses_v1_regions_test AS region ON syn_pre.id = region.target_id
 GROUP BY (syn_pre.pre_pt_root_id, region.tag)
 ) a
 FULL JOIN
-    (SELECT syn_[post.post](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/CAVE-Views/post.post)_pt_root_id AS post_pt_root_id, region.tag AS tag, COUNT(*) AS n
+    (SELECT syn_post.post_pt_root_id AS post_pt_root_id, region.tag AS tag, COUNT(*) AS n
 FROM synapses_v1__wclee_fly_cns_001 AS syn_post
-INNER JOIN synapses_v1_regions_test AS region ON syn_[post.id](http://post.id/) = [region.target](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/CAVE-Views/region.target)_id
-GROUP BY (syn_[post.post](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/CAVE-Views/post.post)_pt_root_id, region.tag)
+INNER JOIN synapses_v1_regions_test AS region ON syn_post.id = region.target_id
+GROUP BY (syn_post.post_pt_root_id, region.tag)
 ) b
 ON
-  a.pre_pt_root_id = [b.post](https://github.com/jasper-tms/the-BANC-fly-connectome/wiki/CAVE-Views/b.post)_pt_root_id AND a.tag = b.tag
+  a.pre_pt_root_id = b.post_pt_root_id AND a.tag = b.tag
 ```
