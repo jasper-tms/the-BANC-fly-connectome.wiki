@@ -381,6 +381,7 @@ Note that these annotations can apply to both sensory neurons and motor neurons
 - innervates neck
 - innervates corpus cardiacum
 - innervates corpus allatum
+- innervates aorta
 - innervates leg
   - innervates T1 leg
     - innervates thorax
