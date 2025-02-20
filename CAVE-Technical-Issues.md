@@ -22,11 +22,12 @@ What causes a run to get stuck? Can they be manually invoked?
 > *forrestc*: i’m not sure. i would have to check the logs and double check the schedule to make sure there isn’t some weird loophole
 > due to the nature of cron its not so simple as just saying we are running every day because you want to run with different parameters some days (to get monthlies)
 
-## Live queries to views
+## Using views
+### Live queries to views
 
 The view `somas_v1` is a masking view of somas. We are unable to do filtered live queries, despite `live_compatible=True` in `analysisviews`. [[CAVE Live Live Query](https://caveclient.readthedocs.io/en/latest/api/caveclient.html#caveclient.materializationengine.MaterializationClientV3.live_live_query)]
 
-## Materialized views
+### Materialized views
 
 We have created several views which take a while to compute. What infrastructure would be needed to have the materialization engine generate these are a _materialized_ view with each version and also be queryable? (e.g., daily synapse counts by neuron)
 
