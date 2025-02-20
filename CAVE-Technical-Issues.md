@@ -2,13 +2,25 @@
 
 This is an on-going list of technical questions & issues encountered as part of [BANC](https://banc.community/) and [FANC](https://fanc.community/), both of which are hosted by the CAVE deployment at `cave.fanc-fly.com`.
 
-## Never ending `live_live` updates
+## Materialization
 
-> live_live_query returns an HTTPError: `"werkzeug.exceptions.NotAcceptable: 406 Not Acceptable: There are 1 annotations that need supervoxel lookups, wait till new annotation ingest is done or pick an less recent timestamp\\n"]}\n` for the table where the ingest is hanging, but other tables are still responsive
+### Failed runs
+
+~48 (10%) of materializations still report "RUNNING".
+
+What causes a run to get stuck? Can they be manually invoked?
+
+### Never ending `live_live` updates
+
+> *jasper* live_live_query returns an HTTPError: `"werkzeug.exceptions.NotAcceptable: 406 Not Acceptable: There are 1 annotations that need supervoxel lookups, wait till new annotation ingest is done or pick an less recent timestamp\\n"]}\n` for the table where the ingest is hanging, but other tables are still responsive
 ([MaterializationEngine::shared_tasks.py]
 
 (https://github.com/CAVEconnectome/MaterializationEngine/blob/173ed21636ba8aeb0793945ab05c87855decd05c/materializationengine/shared_tasks.py#L123))
 
+
+### Random days skipped
+> *forrestc*: i’m not sure. i would have to check the logs and double check the schedule to make sure there isn’t some weird loophole
+> due to the nature of cron its not so simple as just saying we are running every day because you want to run with different parameters some days (to get monthlies)
 
 ## Live queries to views
 
