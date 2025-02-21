@@ -47,7 +47,7 @@ Here is the full list of annotations that can be posted to / found in this table
   - gustatory neuron
   - thermosensory neuron
   - hygrosensory neuron
-- central neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
+- CNS neuron `(any neuron that stays within the central nervous system, i.e. the brain and/or VNC)`
   - <details><summary>optic lobe intrinsic (click to see subtypes)</summary>
 
     - centrifugal
@@ -310,10 +310,10 @@ Here is the full list of annotations that can be posted to / found in this table
   - visual centrifugal
   - central brain intrinsic
   - VNC intrinsic
-- efferent `(has a cell body in the central nervous system & axon leaves through a peripheral nerve to innervate something in the body – see also the section below "body part innervated")`
+- efferent neuron `(has a cell body in the central nervous system & axon leaves through a peripheral nerve to innervate something in the body – see also the section below "body part innervated")`
   - motor neuron `(a neuron that releases glutamate directly onto muscle fibers to cause them to them contract)` 
   - UM neuron `(unpaired median neuron – an efferent neuron with its soma on the midline, typically octopaminergic)`
-  - endocrine
+  - endocrine neuron
 - glia `(for examples of glial subtypes, see image below from Kremer et al. 2017 Glia)`
   - trachea
   - astrocyte
