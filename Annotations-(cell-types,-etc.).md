@@ -803,10 +803,40 @@ Here is the full list of annotations that can be posted to / found in this table
 ### anterior-posterior projection pattern
 - descending `(axon comes from the brain to the VNC via the neck connective)`
 - ascending `(axon goes from the VNC to the brain via the neck connective)`
-- leg local `(arbor is entirely within one leg's neuromere, or within the left+right neuromeres for a left+right leg pair)`
+
+### leg neuromere projection pattern
+- leg local `(innervates only 1 leg neuromere, or the 2 neuromeres for a left-right pair of legs. This annotation does NOT indicate that the cell innervates ONLY the leg neuromeres – the cell can also innervate other non-leg-neuromere regions like tectulum.)`
   - T1 leg local
   - T2 leg local
   - T3 leg local
+- leg intersegmental `(innervates neuromeres for multiple pairs of legs. This annotation does NOT indicate that the cell innervates ONLY the leg neuromeres – the cell can also innervate other non-leg-neuromere regions like tectulum.)`
+  - T1+T2 leg intersegmental
+    - T1-to-T2 leg intersegmental
+    - T2-to-T1 leg intersegmental
+  - T1+T3 leg intersegmental
+    - T1-to-T3 leg intersegmental
+    - T3-to-T1 leg intersegmental
+  - T2+T3 leg intersegmental
+    - T2-to-T3 leg intersegmental
+    - T3-to-T2 leg intersegmental
+  - T1+T2+T3 leg intersegmental
+
+### tectulum projection pattern
+- teculum local `(innervates only 1 segment of the teculum. This annotation does NOT indicate that the cell innervates ONLY the tectulum – the cell can also innervate other non-tectulum regions like the leg neuromeres.)`
+  - neck tectulum local
+  - wing tectulum local
+  - haltere tectulum local
+- tectulum intersegmental `(innervates multiple segments of the tectulum. This annotation does NOT indicate that the cell innervates ONLY the tectulum – the cell can also innervate other non-tectulum regions like the leg neuromeres.)`
+  - neck+wing tectulum intersegmental
+    - neck-to-wing tectulum intersegmental
+    - wing-to-neck tectulum intersegmental
+  - neck+haltere tectulum intersegmental
+    - neck-to-haltere tectulum intersegmental
+    - haltere-to-neck tectulum intersegmental
+  - wing+haltere tectulum intersegmental
+    - wing-to-neck tectulum intersegmental
+    - haltere-to-wing tectulum intersegmental
+  - neck+wing+haltere teculum intersegmental
 
 ### left-right projection pattern
 - unilateral `(all synaptic connections are on one side of the midplane)`
@@ -839,6 +869,7 @@ Note that these annotations can apply to both sensory neurons and motor neurons
     - innervates femur
     - innervates femur-tibia joint
     - innervates tibia
+    - innervates tibia-tarsus joint
     - innervates tarsus
   - innervates T2 leg
     - innervates thorax
@@ -849,6 +880,7 @@ Note that these annotations can apply to both sensory neurons and motor neurons
     - innervates femur
     - innervates femur-tibia joint
     - innervates tibia
+    - innervates tibia-tarsus joint
     - innervates tarsus
   - innervates T3 leg
     - innervates thorax
@@ -859,11 +891,19 @@ Note that these annotations can apply to both sensory neurons and motor neurons
     - innervates femur
     - innervates femur-tibia joint
     - innervates tibia
+    - innervates tibia-tarsus joint
     - innervates tarsus
+- innervates notum
+  - innervates scutum
+  - innervates scutellum
 - innervates wing
 - innervates haltere
 - innervates spiracle
 - innervates abdomen
+
+### body side innervated
+- innervates left side of body
+- innervates right side of body
 
 ### muscle innervated
 These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_](https://fanc.community/Connectomic-reconstruction-of-a-female-Drosophila-ventral-nerve-cord-%28Azevedo%2C-Lesser%2C-Phelps%2C-Mark-et-al.-2024-Nature%29)
