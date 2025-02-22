@@ -240,15 +240,19 @@ Here is the full list of annotations that can be posted to / found in this table
       - Sm41
       - Sm42
       - Sm43
-    - T neuron
+    - T1 neuron
       - T1
+    - T2 neuron
       - T2
       - T2a
+    - T3 neuron
       - T3
+    - T4 neuron
       - T4a
       - T4b
       - T4c
       - T4d
+    - T5 neuron
       - T5a
       - T5b
       - T5c
