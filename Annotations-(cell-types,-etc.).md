@@ -304,9 +304,9 @@ Here is the full list of annotations that can be posted to / found in this table
       - Y4
       - Y11
       - Y12
-</details>
+  </details>
 
-- - visual projection
+  - visual projection
   - visual centrifugal
   - central brain intrinsic
   - VNC intrinsic
