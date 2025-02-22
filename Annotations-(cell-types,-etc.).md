@@ -934,6 +934,11 @@ These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_
 - innervates wing steering muscle
 - innervates wing tension muscle
 
+### neuron identity
+Freeform text annotations indicating a neuron's specific cell type / name / identity
+
+### freeform
+Freeform text annotations not related to a neuron's specific cell type / name / identity
 
 ## backbone_proofread
 [Link to table on CAVE](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/backbone_proofread)
