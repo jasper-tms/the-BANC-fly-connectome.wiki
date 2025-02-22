@@ -312,7 +312,7 @@ Here is the full list of annotations that can be posted to / found in this table
 
   - <details><summary>visual projection <i>(click to expand)</i></summary>
 
-    - LC
+    - lobula columnar
       - LC4
       - LC6
       - LC9
@@ -366,7 +366,7 @@ Here is the full list of annotations that can be posted to / found in this table
       - LCe07
       - LCe08
       - LCe09
-    - LT
+    - lobula tangential
       - LT1a
       - LT1b
       - LT1c
@@ -490,10 +490,10 @@ Here is the full list of annotations that can be posted to / found in this table
       - LTe74
       - LTe75
       - LTe76
-    - LPC
+    - lobula plate columnar
       - LPC1
       - LPC2
-    - LPLC
+    - lobula plate lobula columnar
       - LPLC1
       - LPLC2
       - LPLC4
@@ -523,7 +523,12 @@ Here is the full list of annotations that can be posted to / found in this table
       - LPT54
       - LPTe01
       - LPTe02
-    - MeMe
+      - Nod1
+      - Nod2
+      - Nod3
+      - Nod5
+      - H2
+    - medulla medulla
       - MeMe_e02
       - MeMe_e03
       - MeMe_e04
@@ -531,7 +536,7 @@ Here is the full list of annotations that can be posted to / found in this table
       - MeMe_e06
       - MeMe_e07
       - MeMe_e08
-    - MeTu
+    - medulla tubercle
       - MeTu1
       - MeTu2a
       - MeTu2b
@@ -543,9 +548,9 @@ Here is the full list of annotations that can be posted to / found in this table
       - MeTu4c
       - MeTu4d
       - MeTu4_unknown
-    - MeLp
+    - medulla lobula plate
       - MeLp1
-    - aMe
+    - amacrine medulla
       - aMe1
       - aMe3
       - aMe5
@@ -559,7 +564,7 @@ Here is the full list of annotations that can be posted to / found in this table
       - aMe20
       - aMe25
       - aMe26
-    - VS
+    - vertical system
       - VSm
       - VS1
       - VS2
@@ -571,7 +576,7 @@ Here is the full list of annotations that can be posted to / found in this table
       - VS8
       - VST1
       - VST2
-    - MT
+    - medulla tangential
       - MTe01a
       - MTe01b
       - MTe02
@@ -627,24 +632,16 @@ Here is the full list of annotations that can be posted to / found in this table
       - MTe52
       - MTe53
       - MTe54
-    - Nod
-      - Nod1
-      - Nod2
-      - Nod3
-      - Nod5
-    - H
-      - H2
-    - HS
+      - MC65
+    - horizontal system
       - HSE
       - HSN
       - HSS
-    - MC
-      - MC65
   </details>
 
   - <details><summary>visual centrifugal <i>(click to expand)</i></summary>
 
-    - LT
+    - lobula tangential
       - LT34
       - LT36
       - LT37
@@ -655,21 +652,21 @@ Here is the full list of annotations that can be posted to / found in this table
       - LT42
       - LT56
       - LT70
-    - LPT
+    - lobula plate tangential
       - LPT53
       - LPT57
       - LPT58
-    - aMe
+    - amacrine medulla
       - aMe4
       - aMe17a1
       - aMe17a2
       - aMe17b
       - aMe17c
-    - mAL
+    - medial antennal lobula
       - mALC3
       - mALC4
       - mALC5
-    - cM
+    - centrifugal medulla
       - cM01a
       - cM01b
       - cM01c
@@ -694,13 +691,13 @@ Here is the full list of annotations that can be posted to / found in this table
       - cM17
       - cM18
       - cM19
-    - cML
+    - centrifugal medulla lobula
       - cML01
       - cML02
-    - cMLLP
+    - centrifugal medulla lobula lobula plate
       - cMLLP01
       - cMLLP02
-    - cL
+    - centrifugal lobula
       - cL01
       - cL02a
       - cL02b
@@ -728,23 +725,23 @@ Here is the full list of annotations that can be posted to / found in this table
       - cL22a
       - cL22b
       - cL22c
-    - cLM
+    - centrifugal lobula medulla
       - cLM01
-    - cLP
+    - centrifugal lobula plate
       - cLP01
       - cLP02
       - cLP03
       - cLP04
       - cLP05
       - cLPL01
-    - cLLP
+    - centrifugal lobula lobula plate
       - cLLP02
-    - cLLPM
+    - centrifugal lobula lobula plate medulla
       - cLLPM01
       - cLLPM02
-    - VC
+    - ventral centrifugal
       - VCH
-    - OA
+    - optic anterior
       - OA-AL2b1
       - OA-AL2b2
       - OA-AL2i1
