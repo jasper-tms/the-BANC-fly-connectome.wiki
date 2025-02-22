@@ -43,5 +43,64 @@ FANC has a number of tables that have been marked deleted but remain resident in
 We noticed tables marked `valid=False` are *not* included. What is the expected behavior with `deletion` and `valid`?
 Should we be marking these tables invalid?
 
+<details><summary>Click to see an example of `client.annotation.delete_table()` not really doing anything (in FANC):</summary>
+
+```python
+In [2]: client.annotation.get_table_metadata('proofread_by_andrewcook')
+Out[2]: 
+{'id': 67,
+ 'schema_type': 'proofreading_boolstatus_user',
+ 'table_name': 'proofread_by_andrewcook__mar2021_prod',
+ 'valid': True,
+ 'created': '2023-04-07T15:11:24.832055',
+ 'deleted': None,
+ 'user_id': '2660',
+ 'description': 'A collection of cells that Andrew Cook has marked as being proofread.',
+ 'notice_text': None,
+ 'reference_table': None,
+ 'flat_segmentation_source': None,
+ 'write_permission': 'PRIVATE',
+ 'read_permission': 'PUBLIC',
+ 'last_modified': '2023-04-07T15:11:21.455458',
+ 'segmentation_source': None,
+ 'pcg_table_name': 'mar2021_prod',
+ 'last_updated': '2025-02-22T10:10:01.184708',
+ 'annotation_table': 'proofread_by_andrewcook',
+ 'voxel_resolution': [4.3, 4.3, 45.0]}
+
+In [3]: client.materialize.live_live_query('proofread_by_andrewcook', 'now')
+WARNING:root:Deprecation: this method is to facilitate beta testing of this feature,             it will likely get removed in future versions. 
+Out[3]: 
+   id                          created valid  ...   pt_supervoxel_id          pt_root_id            pt_position
+0   1 2023-04-07 15:11:21.212328+00:00     t  ...  73539806579642013  648518346486614449  [43232, 134024, 4218]
+
+[1 rows x 9 columns]
+
+In [4]: client.annotation.delete_table('proofread_by_andrewcook')
+Out[4]: True
+
+In [5]: client.annotation.get_table_metadata('proofread_by_andrewcook')
+Out[5]: 
+{'id': 67,
+ 'schema_type': 'proofreading_boolstatus_user',
+ 'table_name': 'proofread_by_andrewcook__mar2021_prod',
+ 'valid': True,
+ 'created': '2023-04-07T15:11:24.832055',
+ 'deleted': None,
+ 'user_id': '2660',
+ 'description': 'A collection of cells that Andrew Cook has marked as being proofread.',
+ 'notice_text': None,
+ 'reference_table': None,
+ 'flat_segmentation_source': None,
+ 'write_permission': 'PRIVATE',
+ 'read_permission': 'PUBLIC',
+ 'last_modified': '2023-04-07T15:11:21.455458',
+ 'segmentation_source': None,
+ 'pcg_table_name': 'mar2021_prod',
+ 'last_updated': '2025-02-22T10:10:01.184708',
+ 'annotation_table': 'proofread_by_andrewcook',
+ 'voxel_resolution': [4.3, 4.3, 45.0]}
+```
+
 ### Actual deletion (removing from database)
 ~6 months ago, the process of manually deleting a table and removing it from `analysistables` would cause CAVE to hang. Has this bug been fixed?
