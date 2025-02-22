@@ -758,8 +758,8 @@ Here is the full list of annotations that can be posted to / found in this table
   - VNC intrinsic
 - efferent neuron `(has a cell body in the central nervous system & axon leaves through a peripheral nerve to innervate something in the body – see also the section below "body part innervated")`
   - motor neuron `(a neuron that releases glutamate directly onto muscle fibers to cause them to them contract)` 
-  - UM neuron `(unpaired median neuron – an efferent neuron with its soma on the midline, typically octopaminergic)`
-  - endocrine neuron
+  - UM neuron `(unpaired median neuron: an efferent neuron with a midline soma and symmetric bilateral projections)`
+  - endocrine neuron `(a neuron that secretes hormones or innervates a hormone-producing gland)`
 - glia `(for examples of glial subtypes, see image below from Kremer et al. 2017 Glia)`
   - trachea
   - astrocyte
