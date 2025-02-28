@@ -1,10 +1,10 @@
 ## Training materials
-- [BANC Proofreading 101: Climb into Spelunker](https://blog.flywire.ai/2024/02/15/banc-proofreading-101-climb-into-spelunker/)
+- [BANC Proofreading 101: Climb into Spelunker](https://blog.flywire.ai/2024/12/20/banc-proofreading-101-climb-into-spelunker/)
 - [FlyWire/FAFB training materials](https://docs.google.com/document/d/1ItdRpMybhx1ebjI41TQZDFIymfruk_GiZu4ztP6f3OM) / [FlyWire Proofreading Tips and Tricks](https://www.youtube.com/playlist?list=PLZlCbXsRJFCwjTWPMoGNrU37X4ELzdECk)
   - These materials are not specific to the BANC (they were made for the fly brain dataset FAFB), but they nevertheless contain useful information about connectomics, fly neurons, and neuroglancer that will help for doing work in the BANC.
 - [Proofreading and annotation demo](https://www.youtube.com/watch?v=9IXrXjh5jdw) (Video)
   - 18 mins for the basics / 44 mins for the basics plus additional proofreading and annotation demonstrations
-- [Expert Proofreading Tips for the BANC](https://blog.flywire.ai/2024/02/14/banc-proofreading/)
+- [Expert Proofreading Tips for the BANC](https://blog.flywire.ai/2024/12/20/expert-proofreading-tips-for-the-banc-brain-and-nerve-cord-dataset/)
 
 ## Try proofreading yourself
 
