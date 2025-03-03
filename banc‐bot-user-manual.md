@@ -72,7 +72,7 @@ These sorts of messages will delete an annotation on a neuron, if you're the one
 - 720575941622740682- motor neuron
 - 110568, 107775, 3100- motor neuron
 
-These look just like the `!` commands used to add annotations, but with a `-` (minus sign) instead.
+These look just like the `!` commands used to add annotations, but with a `-` (minus sign) instead. (Small exception: For `neuron identity` or `freeform` annotations, you _don't_ put `neuron identity: ` or `freeform: ` in your deletion message.)
 
 If you try to delete an annotation that someone else made, the bot won't delete it but instead will tell you who made the annotation so you can contact them and ask them to delete the annotation if you want to.
 
