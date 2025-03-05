@@ -791,6 +791,7 @@ Here is the full list of annotations that can be posted to / found in this table
 - soma in brain
   - soma in central brain
   - soma in optic lobe
+- soma in neck connective
 - soma in VNC
   - soma in T1
   - soma in T2
@@ -901,6 +902,7 @@ Note that these annotations can apply to both sensory neurons and motor neurons
 ### body side innervated
 - innervates left side of body
 - innervates right side of body
+- innervates both sides of body
 
 ### muscle innervated
 These muscle names come from [Azevedo, Lesser, Phelps, Mark et al. 2024 _Nature_](https://fanc.community/Connectomic-reconstruction-of-a-female-Drosophila-ventral-nerve-cord-%28Azevedo%2C-Lesser%2C-Phelps%2C-Mark-et-al.-2024-Nature%29)
