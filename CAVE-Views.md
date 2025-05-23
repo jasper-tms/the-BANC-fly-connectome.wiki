@@ -173,3 +173,35 @@ JOIN synapses_250226__wclee_fly_cns_001 AS b
 ON a.id = b.id
 WHERE a.valid IS true;
 ```
+
+#
+
+This view combines `synapses_250226_human_readable` with the predictions in `synapses_250226_nt_prediction_35`.
+This view uses a left join, e.g., all synapses are listed, even those without predictions.
+
+```sql
+CRETE VIEW synapses_250226_nt_prediction_35_human_readable AS
+SELECT a.id AS synapse_id,
+  ST_X(a.pre_pt_position) AS pre_pt_x,
+  ST_Y(a.pre_pt_position) AS pre_pt_y,
+  ST_Z(a.pre_pt_position) AS pre_pt_z,
+  ST_X(a.post_pt_position) AS post_pt_x,
+  ST_Y(a.post_pt_position) AS post_pt_y,
+  ST_Z(a.post_pt_position) AS post_pt_z,
+  ROUND(ST_X(a.ctr_pt_position)) AS ctr_pt_x,
+  ROUND(ST_Y(a.ctr_pt_position)) AS ctr_pt_y,
+  ROUND(ST_Z(a.ctr_pt_position)) AS ctr_pt_z,
+  a.size AS size,
+  b.pre_pt_supervoxel_id AS pre_pt_supervoxel_id,
+  b.pre_pt_root_id AS pre_pt_root_id,
+  b.post_pt_supervoxel_id AS post_pt_supervoxel_id,
+  b.post_pt_root_id AS post_pt_root_id,
+  nt.tag AS type,
+  nt.value AS value
+FROM synapses_250226 AS a
+JOIN synapses_250226__wclee_fly_cns_001 AS b
+ON a.id = b.id
+LEFT JOIN synapses_250226_nt_prediction_35 as nt
+ON a.id = nt.target_id
+WHERE a.valid IS true
+```
