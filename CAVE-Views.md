@@ -97,7 +97,7 @@ GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
 ```
 
 ## synapses_250226_backbone_proofread_and_peripheral_nerves_counts
-```
+```sql
 CREATE VIEW synapses_250226_backbone_proofread_and_peripheral_nerves_counts AS
 SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
 FROM synapses_250226__wclee_fly_cns_001 AS syn
@@ -180,7 +180,7 @@ This view combines `synapses_250226_human_readable` with the predictions in `syn
 This view uses a left join, e.g., all synapses are listed, even those without predictions.
 
 ```sql
-CRETE VIEW synapses_250226_nt_prediction_35_human_readable AS
+CREATE VIEW synapses_250226_nt_prediction_35_human_readable AS
 SELECT a.id AS synapse_id,
   ST_X(a.pre_pt_position) AS pre_pt_x,
   ST_Y(a.pre_pt_position) AS pre_pt_y,
