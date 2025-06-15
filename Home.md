@@ -3,16 +3,17 @@
 - 3D segmentation to extract the shapes of neurons and other objects in the dataset was performed by [Zetta AI](https://zetta.ai).
 - The community proofreading and annotation effort is coordinated by [FlyWire](https://flywire.ai/banc).
 
-A manuscript describing the BANC is currently in preparation, aiming to be finished by the end of 2024. During this phase, we are happily sharing the unpublished, work-in-progress dataset with all interested researchers, although use is currently subject to a publication embargo as we prepare our manuscript. See the links on this page to FlyWire for more information.
+A manuscript describing the BANC is currently in preparation, aiming to be finished by in the second half of 2025. During this phase, we are happily sharing the unpublished, work-in-progress dataset with all interested researchers, although use is currently subject to a publication embargo as we prepare our manuscript. See the links on this page to FlyWire for more information.
 
 ## Table of contents
 ### General information about the dataset
-Generating the BANC connectome required 5 main phases that each took roughly 1 year:
+Generating the BANC connectome required 6 main phases that took around 1 year each:
 - 2020: Sample preparation ([read details](Sample-choice-and-tissue-preparation))
 - 2021: Serial sectioning and electron microscope imaging ([read details](The-EM-image-dataset))
 - 2022: Image alignment
 - 2023: Automated reconstruction of cells & synapses ([read details](Automated-segmentation))
 - 2024: Proofreading and annotation (see [FlyWire-BANC homepage](https://flywire.ai/banc))
+- 2025: Analysis
 
 ### Resources for connectome proofreading and annotation
 - [[Proofreading training materials]]
