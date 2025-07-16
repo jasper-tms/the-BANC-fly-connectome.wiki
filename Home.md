@@ -21,3 +21,9 @@ Generating the BANC connectome required 6 main phases that took around 1 year ea
 - [[Annotations (cell types, etc.)]]
 - [[banc‐bot user manual]]
 - [Join the FlyWire community to contribute yourself](https://flywire.ai/banc)
+
+### Download publicly released data
+This section is under active development.
+- Google Cloud Bucket [lee-lab_brain-and-nerve-cord-fly-connectome](https://console.cloud.google.com/storage/browser/lee-lab_brain-and-nerve-cord-fly-connectome)
+- [FlyWire Codex (connectome data explorer)](https://codex.flywire.ai)
+- TODO Zenodo link
