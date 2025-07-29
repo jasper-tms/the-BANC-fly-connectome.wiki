@@ -1,5 +1,6 @@
 We currently store information about cells in a few different [CAVE tables](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord?middle_auth_url=global.daf-apis.com%2Fsticky_auth):
 - [cell_info](#cell_info): Cell type information.
+- codex_annotations: More comprehensive cell type information that largely supersedes cell_info, though this is a work in progress with more details about how to use this table coming soon.
 - [backbone_proofread](#backbone_proofread): Whether a neuron has received a first pass of proofreading to correct all major errors.
 - [neck_connective_y92500](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/neck_connective_y92500): Neurons that pass through the neck connective.
 - [peripheral_nerves](https://cave.fanc-fly.com/annotation/views/aligned_volume/brain_and_nerve_cord/table/peripheral_nerves): Neurons that pass through peripheral nerves (sensory and motor neurons).
