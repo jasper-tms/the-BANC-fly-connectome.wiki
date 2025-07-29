@@ -16,15 +16,15 @@ Generating the BANC connectome required 6 main phases that took around 1 year ea
 - 2024: Proofreading and annotation (see [FlyWire-BANC homepage](https://flywire.ai/banc))
 - 2025: Analysis
 
+### Download publicly released data
+- View the EM dataset and reconstructed neurons in neuroglancer: https://ng.banc.community/view
+- Explore the connectome with FlyWire Codex: https://codex.flywire.ai
+- Browse and download connectome data files: [gs://lee-lab_brain-and-nerve-cord-fly-connectome](https://console.cloud.google.com/storage/browser/lee-lab_brain-and-nerve-cord-fly-connectome)
+- Coming soon: Dataverse link to a snapshot of the connectome data files
+
 ### Resources for connectome proofreading and annotation
 - [[Proofreading training materials]]
 - [[Neuroglancer states for proofreading]]
 - [[Annotations (cell types, etc.)]]
 - [[banc‐bot user manual]]
 - [Join the FlyWire community to contribute yourself](https://flywire.ai/banc)
-
-### Download publicly released data
-This section is under active development.
-- Google Cloud Bucket [lee-lab_brain-and-nerve-cord-fly-connectome](https://console.cloud.google.com/storage/browser/lee-lab_brain-and-nerve-cord-fly-connectome)
-- [FlyWire Codex (connectome data explorer)](https://codex.flywire.ai)
-- TODO Zenodo link
