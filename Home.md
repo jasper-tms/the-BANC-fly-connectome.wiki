@@ -4,10 +4,9 @@
 - Neuron proofreading was performed by a distributed community of researchers and citizen scientists from around the world in collaboration with the [FlyWire Consortium](https://flywire.ai/banc) led by [Mala Murthy](https://murthylab.princeton.edu) and [Sebastian Seung](https://seunglab.org) and Princeton University.
 - Annotation and analysis were spearheaded by [Alex Bates](https://scholar.google.com/citations?user=BOVTiXIAAAAJ) and [Helen Yang](https://braininitiative.nih.gov/helen-yang-phd) in [Rachel Wilson's lab](https://wilson.hms.harvard.edu) at Harvard Medical School.
 
-A manuscript describing the BANC is currently in preparation, aiming to be finished by in the second half of 2025. During this phase, we are happily sharing the unpublished, work-in-progress dataset with all interested researchers. See the links on this page to FlyWire for more information.
+A manuscript describing the BANC is currently in preparation, aiming to be finished by in the second half of 2025. During this phase, we are happily sharing the unpublished, work-in-progress dataset with all interested researchers. See the links on this page for more information.
 
-## Table of contents
-### General information about the dataset
+## General information about the dataset
 Generating the BANC connectome required 6 main phases that took around 1 year each:
 - 2020: Sample preparation ([read details](Sample-choice-and-tissue-preparation))
 - 2021: Serial sectioning and electron microscope imaging ([read details](The-EM-image-dataset))
@@ -16,13 +15,13 @@ Generating the BANC connectome required 6 main phases that took around 1 year ea
 - 2024: Proofreading and annotation (see [FlyWire-BANC homepage](https://flywire.ai/banc))
 - 2025: Analysis
 
-### Download publicly released data
+## View & download publicly released data
 - View the EM dataset and reconstructed neurons in neuroglancer: https://ng.banc.community/view
 - Explore the connectome with FlyWire Codex: https://codex.flywire.ai
 - Browse and download connectome data files: [gs://lee-lab_brain-and-nerve-cord-fly-connectome](https://console.cloud.google.com/storage/browser/lee-lab_brain-and-nerve-cord-fly-connectome)
 - Coming soon: Dataverse link to a snapshot of the connectome data files
 
-### Resources for connectome proofreading and annotation
+## Resources for connectome proofreading and annotation
 - [[Proofreading training materials]]
 - [[Neuroglancer states for proofreading]]
 - [[Annotations (cell types, etc.)]]
