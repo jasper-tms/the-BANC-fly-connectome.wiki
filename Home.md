@@ -4,7 +4,7 @@
 - Neuron proofreading was performed by a distributed community of academic researchers, citizen scientists, and image analysts from around the world, including the [FlyWire Consortium](https://flywire.ai/banc) and [Aelysia](https://aelysia.eu).
 - Annotation and analysis were spearheaded by [Alex Bates](https://scholar.google.com/citations?user=BOVTiXIAAAAJ) and [Helen Yang](https://scholar.google.com/citations?hl=en&user=T5rocQ0AAAAJ&view_op=list_works&sortby=pubdate) in [Rachel Wilson's lab](https://wilson.hms.harvard.edu) at Harvard Medical School.
 
-A manuscript describing the BANC is currently in preparation, aiming to be finished by in the second half of 2025. During this phase, we are happily sharing the unpublished, work-in-progress dataset with all interested researchers. See the links on this page for more information.
+**Read more about the project in our preprint: ["Distributed control circuits across a brain-and-cord connectome"](https://www.biorxiv.org/content/10.1101/2025.07.31.667571)**
 
 ## General information about the dataset
 Generating the BANC connectome required 6 main phases that took around 1 year each:
