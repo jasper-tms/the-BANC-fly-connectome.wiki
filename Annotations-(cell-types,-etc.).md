@@ -762,7 +762,7 @@ Here is the full list of annotations that can be posted to / found in this table
   - trachea
   - astrocyte
   - cortex glia
-  - neuropil ensheathing glia _(shown in the figure below as just "ensheathing glia")
+  - neuropil ensheathing glia _(shown in the figure below as just "ensheathing glia")_
   - nervous system ensheathing glia
     - perineural glia
     - subperineural glia  
