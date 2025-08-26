@@ -142,6 +142,8 @@ GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
 ```
 
 ## synapses_v2_backbone_proofread_and_peripheral_nerves_counts
+
+```sql
 CREATE VIEW synapses_v2_backbone_proofread_and_peripheral_nerves_counts AS
 SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
 FROM synapses_v2__wclee_fly_cns_001 AS syn
