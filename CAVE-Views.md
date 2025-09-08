@@ -116,31 +116,6 @@ ON root_ids_post.pt_root_id = syn.post_pt_root_id
 GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
 ```
 
-
-## synapses_250226_backbone_proofread_and_peripheral_nerves_counts
-```sql
-CREATE VIEW synapses_250226_backbone_proofread_and_peripheral_nerves_counts AS
-SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
-FROM synapses_250226__wclee_fly_cns_001 AS syn
-INNER JOIN (
-  SELECT DISTINCT pt_root_id
-  FROM backbone_proofread__wclee_fly_cns_001 AS bpm1
-  INNER JOIN backbone_proofread AS bp1
-  ON bpm1.id = bp1.id AND bp1.proofread = True AND bp1.valid = True
-  UNION
-  SELECT pt_root_id FROM peripheral_nerves__wclee_fly_cns_001) root_ids_pre
-ON root_ids_pre.pt_root_id = syn.pre_pt_root_id
-INNER JOIN (
-  SELECT DISTINCT pt_root_id
-  FROM backbone_proofread__wclee_fly_cns_001 AS bpm1
-  INNER JOIN backbone_proofread AS bp1
-  ON bpm1.id = bp1.id AND bp1.proofread = True AND bp1.valid = True
-  UNION
-  SELECT pt_root_id FROM peripheral_nerves__wclee_fly_cns_001) root_ids_post
-ON root_ids_post.pt_root_id = syn.post_pt_root_id 
-GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
-```
-
 ## synapses_v2_backbone_proofread_and_peripheral_nerves_counts
 
 ```sql
@@ -196,31 +171,6 @@ ON
   a.pre_pt_root_id = b.post_pt_root_id AND a.tag = b.tag
 ```
 
-## synapses_250226_human_readable
-
-```sql
-CREATE VIEW synapses_250226_human_readable AS
-SELECT a.id AS synapse_id,
-  ST_X(a.pre_pt_position) AS pre_pt_x,
-  ST_Y(a.pre_pt_position) AS pre_pt_y,
-  ST_Z(a.pre_pt_position) AS pre_pt_z,
-  ST_X(a.post_pt_position) AS post_pt_x,
-  ST_Y(a.post_pt_position) AS post_pt_y,
-  ST_Z(a.post_pt_position) AS post_pt_z,
-  ROUND(ST_X(a.ctr_pt_position)) AS ctr_pt_x,
-  ROUND(ST_Y(a.ctr_pt_position)) AS ctr_pt_y,
-  ROUND(ST_Z(a.ctr_pt_position)) AS ctr_pt_z,
-  a.size AS size,
-  b.pre_pt_supervoxel_id AS pre_pt_supervoxel_id,
-  b.pre_pt_root_id AS pre_pt_root_id,
-  b.post_pt_supervoxel_id AS post_pt_supervoxel_id,
-  b.post_pt_root_id AS post_pt_root_id
-FROM synapses_250226 AS a
-JOIN synapses_250226__wclee_fly_cns_001 AS b
-ON a.id = b.id
-WHERE a.valid IS true;
-```
-
 ## synapses_v2_human_readable
 
 ```sql
@@ -244,39 +194,6 @@ FROM synapses_v2 AS a
 JOIN synapses_v2__wclee_fly_cns_001 AS b
 ON a.id = b.id
 WHERE a.valid IS true;
-```
-
-## synapses_250226_nt_prediction_5_human_readable
-
-This view combines `synapses_250226_human_readable` with the predictions in `synapses_250226_nt_prediction_5`.
-This view uses a left join, e.g., all synapses are listed, even those without predictions.
-... or for predictions of threshold 5...
-
-```sql
-CREATE VIEW synapses_250226_nt_prediction_5_human_readable AS
-SELECT a.id AS synapse_id,
-  ST_X(a.pre_pt_position) AS pre_pt_x,
-  ST_Y(a.pre_pt_position) AS pre_pt_y,
-  ST_Z(a.pre_pt_position) AS pre_pt_z,
-  ST_X(a.post_pt_position) AS post_pt_x,
-  ST_Y(a.post_pt_position) AS post_pt_y,
-  ST_Z(a.post_pt_position) AS post_pt_z,
-  ROUND(ST_X(a.ctr_pt_position)) AS ctr_pt_x,
-  ROUND(ST_Y(a.ctr_pt_position)) AS ctr_pt_y,
-  ROUND(ST_Z(a.ctr_pt_position)) AS ctr_pt_z,
-  a.size AS size,
-  b.pre_pt_supervoxel_id AS pre_pt_supervoxel_id,
-  b.pre_pt_root_id AS pre_pt_root_id,
-  b.post_pt_supervoxel_id AS post_pt_supervoxel_id,
-  b.post_pt_root_id AS post_pt_root_id,
-  nt.tag AS type,
-  nt.value AS value
-FROM synapses_250226 AS a
-JOIN synapses_250226__wclee_fly_cns_001 AS b
-ON a.id = b.id
-LEFT JOIN synapses_250226_nt_prediction_5 as nt
-ON a.id = nt.target_id
-WHERE a.valid IS true
 ```
 
 ## synapses_v2_nt_prediction_5_human_readable
