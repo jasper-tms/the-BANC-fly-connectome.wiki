@@ -19,7 +19,7 @@ Generating the BANC connectome required 6 main phases that took around 1 year ea
 - View the EM dataset and reconstructed neurons in neuroglancer: https://ng.banc.community/view
 - Explore the connectome with FlyWire Codex: https://codex.flywire.ai/banc
 - Browse and download connectome data files: [gs://lee-lab_brain-and-nerve-cord-fly-connectome](https://console.cloud.google.com/storage/browser/lee-lab_brain-and-nerve-cord-fly-connectome)
-- Coming soon: Dataverse link to a snapshot of the connectome data files
+- Access all preprint-related files on Dataverse: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/8TFGGB
 
 ## Resources for connectome proofreading and annotation
 - [[Proofreading training materials]]
