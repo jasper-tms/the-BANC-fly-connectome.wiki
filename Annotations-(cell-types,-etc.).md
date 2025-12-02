@@ -947,7 +947,7 @@ This table lists cells that have received a first pass of proofreading (usually 
 
 ## proofreading_notes
 This table contains additional text tags that have been placed on neurons in the process of proofreading. The table accepts a fixed list of terms:
-- roughly proofread `(a step down from "backbone_proofread" – this means that the neuron is in good enough shape to have its general cell type identified, but it may not yet have its whole backbone added)`
+- roughly proofread `(a step down from "backbone_proofread" – this means that the neuron is in good enough shape to have its general cell type identified, but it may not yet have its whole backbone present)`
 - thoroughly proofread `(a step up from "backbone_proofread" – this means nearly that you can assume that any future edits won't do anything more than add or subtract a small number of synapses / a few short thin branches)`
 - soma is damaged `(damage to the nervous system has made it impossible to connect this segment with its soma)`
 - arbor is damaged `(damage to the nervous system has made it impossible to complete the main arbor of this segment)`
