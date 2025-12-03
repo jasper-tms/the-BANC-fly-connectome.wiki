@@ -951,4 +951,5 @@ This table contains additional text tags that have been placed on neurons in the
 - thoroughly proofread `(a step up from "backbone_proofread" – this means nearly that you can assume that any future edits won't do anything more than add or subtract a small number of synapses / a few short thin branches)`
 - soma is damaged `(damage to the nervous system has made it impossible to connect this segment with its soma)`
 - arbor is damaged `(damage to the nervous system has made it impossible to complete the main arbor of this segment)`
+- large fragment `(a significant fraction of a neuron that is clearly missing some other sigificant fraction of its arbor, which can't easily be proofread further, often due to dataset damage)`
 - merge monster `(giant difficult-to-proofread objects that existed in the initial AI-generated segmentation and have not yet been split apart into realistic cells)`
