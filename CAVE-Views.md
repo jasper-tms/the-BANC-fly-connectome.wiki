@@ -228,3 +228,33 @@ LEFT JOIN synapses_v2_nt_prediction_5 as nt
 ON a.id = nt.target_id
 WHERE a.valid IS true
 ```
+
+## synapses_v3_human_readable
+
+```sql
+CREATE VIEW synapses_v3_human_readable AS
+SELECT a.id AS synapse_id,
+  ST_X(a.pre_pt_position) AS pre_pt_x,
+  ST_Y(a.pre_pt_position) AS pre_pt_y,
+  ST_Z(a.pre_pt_position) AS pre_pt_z,
+  ST_X(a.post_pt_position) AS post_pt_x,
+  ST_Y(a.post_pt_position) AS post_pt_y,
+  ST_Z(a.post_pt_position) AS post_pt_z,
+  ROUND(ST_X(a.ctr_pt_position)) AS ctr_pt_x,
+  ROUND(ST_Y(a.ctr_pt_position)) AS ctr_pt_y,
+  ROUND(ST_Z(a.ctr_pt_position)) AS ctr_pt_z,
+  c.value AS mean,
+  d.value AS median,
+  b.pre_pt_supervoxel_id AS pre_pt_supervoxel_id,
+  b.pre_pt_root_id AS pre_pt_root_id,
+  b.post_pt_supervoxel_id AS post_pt_supervoxel_id,
+  b.post_pt_root_id AS post_pt_root_id
+FROM synapses_v3 AS a
+JOIN synapses_v3__wclee_fly_cns_001 AS b
+ON a.id = b.id
+JOIN synapses_v3_mean_score AS c
+ON a.id = c.id
+JOIN synapses_v3_median_score AS d
+ON a.id = d.id
+WHERE a.valid IS true;
+```
