@@ -258,3 +258,23 @@ JOIN synapses_v3_median_score AS d
 ON a.id = d.id
 WHERE a.valid IS true;
 ```
+
+## synapses_v3_backbone_proofread_counts
+```sql
+CREATE VIEW synapses_v3_backbone_proofread_counts AS
+SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
+FROM synapses_v3__wclee_fly_cns_001 AS syn
+INNER JOIN (
+  SELECT DISTINCT pt_root_id
+  FROM backbone_proofread__wclee_fly_cns_001 AS bpm1
+  INNER JOIN backbone_proofread AS bp1
+  ON bpm1.id = bp1.id AND bp1.proofread = True AND bp1.valid = True) root_ids_pre
+ON root_ids_pre.pt_root_id = syn.pre_pt_root_id
+INNER JOIN (
+  SELECT DISTINCT pt_root_id
+  FROM backbone_proofread__wclee_fly_cns_001 AS bpm1
+  INNER JOIN backbone_proofread AS bp1
+  ON bpm1.id = bp1.id AND bp1.proofread = True AND bp1.valid = True) root_ids_post
+ON root_ids_post.pt_root_id = syn.post_pt_root_id 
+GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
+```
