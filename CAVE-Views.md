@@ -261,6 +261,9 @@ WHERE a.valid IS true;
 ```
 
 ## synapses_v3_backbone_proofread_counts
+
+(Fixed; initial version did not have size)
+
 ```sql
 CREATE VIEW synapses_v3_backbone_proofread_counts AS
 SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
