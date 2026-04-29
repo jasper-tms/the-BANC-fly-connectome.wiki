@@ -229,14 +229,16 @@ ON a.id = nt.target_id
 WHERE a.valid IS true
 ```
 
-## synapses_v3_human_readable
+## synapses_v3_human_readable_with_scores
+
+Version of synapses_v3 human readable, *with* scores. Only valid for materialization *888*.
 
 ```sql
-CREATE VIEW synapses_v3_human_readable AS
+CREATE VIEW synapses_v3_human_readable_with_scores AS
 SELECT a.id AS synapse_id,
   ST_X(a.pre_pt_position) AS pre_pt_x,
   ST_Y(a.pre_pt_position) AS pre_pt_y,
-  ST_Z(a.pre_pt_position) AS pre_pt_z,
+  ST_Z(a.pre_pt_position) AS pre_pDt_z,
   ST_X(a.post_pt_position) AS post_pt_x,
   ST_Y(a.post_pt_position) AS post_pt_y,
   ST_Z(a.post_pt_position) AS post_pt_z,
@@ -260,10 +262,38 @@ ON a.id = d.id
 WHERE a.valid IS true;
 ```
 
+## synapses_v3_human_readable
+
+Version of synapses_v3 *without* scores.
+
+```sql
+CREATE VIEW synapses_v3_human_readable AS
+SELECT a.id AS synapse_id,
+  ST_X(a.pre_pt_position) AS pre_pt_x,
+  ST_Y(a.pre_pt_position) AS pre_pt_y,
+  ST_Z(a.pre_pt_position) AS pre_pDt_z,
+  ST_X(a.post_pt_position) AS post_pt_x,
+  ST_Y(a.post_pt_position) AS post_pt_y,
+  ST_Z(a.post_pt_position) AS post_pt_z,
+  ROUND(ST_X(a.ctr_pt_position)) AS ctr_pt_x,
+  ROUND(ST_Y(a.ctr_pt_position)) AS ctr_pt_y,
+  ROUND(ST_Z(a.ctr_pt_position)) AS ctr_pt_z,
+  a.size AS size,
+  b.pre_pt_supervoxel_id AS pre_pt_supervoxel_id,
+  b.pre_pt_root_id AS pre_pt_root_id,
+  b.post_pt_supervoxel_id AS post_pt_supervoxel_id,
+  b.post_pt_root_id AS post_pt_root_id
+FROM synapses_v3 AS a
+JOIN synapses_v3__wclee_fly_cns_001 AS b
+ON a.id = b.id
+WHERE a.valid IS true;
+```
+
+
+
+
+
 ## synapses_v3_backbone_proofread_counts
-
-(Fixed; initial version did not have size)
-
 ```sql
 CREATE VIEW synapses_v3_backbone_proofread_counts AS
 SELECT syn.pre_pt_root_id AS pre_pt_root_id, syn.post_pt_root_id AS post_pt_root_id, COUNT(*) AS n
@@ -282,3 +312,5 @@ INNER JOIN (
 ON root_ids_post.pt_root_id = syn.post_pt_root_id 
 GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
 ```
+
+
