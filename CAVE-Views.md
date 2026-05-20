@@ -313,4 +313,23 @@ ON root_ids_post.pt_root_id = syn.post_pt_root_id
 GROUP BY (syn.pre_pt_root_id, syn.post_pt_root_id)
 ```
 
+## mitochondria_v1_human_readable
+
+
+```sql
+CREATE VIEW mitochondria_v1_human_readable AS
+SELECT a.id AS mitochondria_id,
+  ST_X(a.pt_position) AS pt_x,
+  ST_Y(a.pt_position) AS pt_y,
+  ST_Z(a.pt_position) AS pt_z,
+  a.volume AS volume,
+  b.pt_supervoxel_id AS pt_supervoxel_id,
+  b.pt_root_id AS pt_root_id
+FROM mitochondria_v1 AS a
+JOIN mitochondria_v1__wclee_fly_cns_001 AS b
+ON a.id = b.id
+WHERE a.valid IS true;
+```
+
+
 
