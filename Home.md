@@ -4,7 +4,7 @@
 - Neuron proofreading was performed by a distributed community of academic researchers, citizen scientists, and image analysts from around the world, including the [FlyWire Consortium](https://flywire.ai/banc) and [Aelysia](https://aelysia.eu).
 - Annotation and analysis were spearheaded by [Alex Bates](https://scholar.google.com/citations?user=BOVTiXIAAAAJ) and [Helen Yang](https://scholar.google.com/citations?hl=en&user=T5rocQ0AAAAJ&view_op=list_works&sortby=pubdate) in [Rachel Wilson's lab](https://wilson.hms.harvard.edu) at Harvard Medical School.
 
-**Read more about the project in our preprint: ["Distributed control circuits across a brain-and-cord connectome"](https://www.biorxiv.org/content/10.1101/2025.07.31.667571)**
+**Read more in our paper, published June 2026 in _Nature_: ["Distributed control circuits across a brain-and-cord connectome"](https://www.nature.com/articles/s41586-026-10735-w)** ([direct pdf access link](https://rdcu.be/fncjS))
 
 ## General information about the dataset
 Generating the BANC connectome required 6 main phases that took around 1 year each:
@@ -19,7 +19,7 @@ Generating the BANC connectome required 6 main phases that took around 1 year ea
 - View the EM dataset and reconstructed neurons in neuroglancer: https://ng.banc.community/view
 - Explore the connectome with FlyWire Codex: https://codex.flywire.ai/banc
 - Browse and download connectome data files: [gs://lee-lab_brain-and-nerve-cord-fly-connectome](https://console.cloud.google.com/storage/browser/lee-lab_brain-and-nerve-cord-fly-connectome)
-- Access all preprint-related files on Dataverse: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/8TFGGB
+- Access all paper-related files on Dataverse: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/8TFGGB
 
 ## Resources for connectome proofreading and annotation
 - [[Proofreading training materials]]
